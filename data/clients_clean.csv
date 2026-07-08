@@ -1,0 +1,886 @@
+client_id,anciennete_mois,age,region,type_offre,moyen_paiement,conso_data_go,conso_voix_min,conso_sms,nb_contacts_support,nb_incidents_reseau,churn
+ORG100380,0.0,20.0,Nord,Postpaid,Virement,1.4,193.0,20.0,1.0,0.0,0
+ORG100855,102.0,47.0,Littoral,Prepaid,Espèces,6.07,401.0,29.0,2.0,1.0,0
+ORG100355,120.0,52.0,Sud-Ouest,Prepaid,Mobile Money,3.94,203.0,18.0,0.0,1.0,0
+ORG100357,107.0,83.0,Centre,Prepaid,Espèces,2.01,665.0,22.0,1.0,3.0,0
+ORG100362,27.0,49.0,Littoral,Hybrid,Mobile Money,0.76,121.0,25.0,2.0,1.0,0
+ORG100486,40.0,41.0,Littoral,Hybrid,Virement,2.99,292.0,27.0,1.0,1.0,0
+ORG100677,10.0,34.0,Sud-Ouest,Prepaid,Mobile Money,5.55,179.0,29.0,0.0,1.0,0
+ORG100595,97.0,28.0,Centre,Postpaid,Mobile Money,11.80875,665.0,34.0,1.0,1.0,0
+ORG100551,47.0,47.0,Littoral,Prepaid,Espèces,3.22,229.0,24.0,0.0,1.0,0
+ORG100030,54.0,49.0,Adamaoua,Postpaid,Carte bancaire,2.58,40.0,24.0,0.0,1.0,0
+ORG100590,96.0,38.0,Centre,Postpaid,Carte bancaire,3.21,211.0,28.0,1.0,1.0,0
+ORG100521,17.0,41.0,Adamaoua,Postpaid,Virement,6.03,211.0,34.0,0.0,0.0,0
+ORG100215,32.0,50.0,Littoral,Hybrid,Carte bancaire,0.48,166.0,19.0,3.0,0.0,0
+ORG100063,117.0,52.0,Sud-Ouest,Prepaid,Mobile Money,3.39,204.0,27.0,0.0,1.0,0
+ORG100316,88.0,50.0,Ouest,Prepaid,Mobile Money,6.75,239.0,29.0,0.0,4.0,0
+ORG100039,76.0,34.0,Littoral,Prepaid,Mobile Money,1.43,711.0,25.0,0.0,1.0,0
+ORG100235,87.0,18.0,Ouest,Postpaid,Mobile Money,7.45,223.0,39.0,0.0,0.0,0
+ORG100863,93.0,72.0,Centre,Postpaid,Mobile Money,11.80875,125.0,24.0,0.0,1.0,0
+ORG100424,50.0,75.0,Adamaoua,Prepaid,Mobile Money,3.32,906.0,35.0,1.0,0.0,0
+ORG100072,56.0,61.0,Centre,Prepaid,Virement,2.31,211.0,27.0,2.0,2.0,0
+ORG100374,107.0,72.0,Adamaoua,Prepaid,Carte bancaire,3.32,325.0,21.0,2.0,1.0,0
+ORG100168,40.0,83.0,Littoral,Prepaid,Mobile Money,3.07,202.0,25.0,2.0,1.0,1
+ORG100830,29.0,77.0,Littoral,Prepaid,Mobile Money,1.61,310.0,27.0,1.0,1.0,0
+ORG100621,57.0,80.0,Nord,Postpaid,Mobile Money,9.19,211.0,29.0,1.0,1.0,0
+ORG100070,96.0,59.0,Sud-Ouest,Prepaid,Mobile Money,9.7,34.0,25.0,3.0,0.0,0
+ORG100067,44.0,59.0,Littoral,Prepaid,Carte bancaire,2.01,102.0,26.0,1.0,0.0,0
+ORG100306,36.0,36.0,Centre,Hybrid,Espèces,0.89,162.0,25.0,1.0,0.0,0
+ORG100829,3.0,61.0,Centre,Hybrid,Espèces,0.37,348.0,23.0,0.0,3.0,1
+ORG100720,16.0,78.0,Littoral,Hybrid,Carte bancaire,11.80875,199.0,29.0,2.0,0.0,0
+ORG100638,95.0,28.0,Nord,Prepaid,Mobile Money,10.44,312.0,27.0,1.0,0.0,0
+ORG100321,13.0,53.0,Ouest,Postpaid,Espèces,5.17,494.0,18.0,2.0,1.0,0
+ORG100786,3.0,56.0,Ouest,Prepaid,Virement,6.29,265.0,18.0,1.0,0.0,0
+ORG100548,62.0,56.0,Littoral,Prepaid,Mobile Money,1.54,159.0,23.0,3.0,4.0,0
+ORG100342,75.0,84.0,Centre,Prepaid,Mobile Money,10.24,28.0,25.0,0.0,0.0,0
+ORG100275,58.0,57.0,Littoral,Prepaid,Mobile Money,1.34,203.0,29.0,3.0,1.0,1
+ORG100501,78.0,56.0,Nord,Postpaid,Mobile Money,1.4,907.0,27.0,0.0,0.0,0
+ORG100294,65.0,19.0,Littoral,Prepaid,Virement,3.32,154.0,25.0,1.0,0.0,0
+ORG100499,51.0,44.0,Littoral,Postpaid,Espèces,3.84,450.0,29.0,0.0,0.0,0
+ORG100630,89.0,81.0,Littoral,Prepaid,Espèces,4.28,99.0,20.0,1.0,0.0,0
+ORG100023,112.0,43.0,Littoral,Postpaid,Mobile Money,0.55,136.0,27.0,1.0,0.0,0
+ORG100440,117.0,30.0,Sud-Ouest,Hybrid,Mobile Money,1.28,346.0,25.0,0.0,1.0,1
+ORG100411,27.0,35.0,Littoral,Hybrid,Mobile Money,1.86,280.0,20.0,1.0,0.0,0
+ORG100218,54.0,28.0,Sud-Ouest,Hybrid,Espèces,3.4,338.0,26.0,2.0,3.0,0
+ORG100522,23.0,77.0,Littoral,Postpaid,Carte bancaire,1.82,245.0,26.0,1.0,1.0,0
+ORG100613,46.0,49.0,Centre,Prepaid,Espèces,1.89,366.0,17.0,1.0,0.0,0
+ORG100795,35.0,82.0,Nord,Prepaid,Mobile Money,1.19,568.0,20.0,2.0,3.0,1
+ORG100756,89.0,21.0,Littoral,Hybrid,Carte bancaire,1.8,212.0,24.0,1.0,2.0,0
+ORG100604,99.0,52.0,Centre,Prepaid,Carte bancaire,1.11,170.0,23.0,1.0,1.0,0
+ORG100703,20.0,76.0,Littoral,Prepaid,Mobile Money,6.08,401.0,28.0,2.0,1.0,0
+ORG100745,44.0,56.0,Littoral,Postpaid,Carte bancaire,0.27,274.0,20.0,1.0,1.0,0
+ORG100363,108.0,40.0,Sud-Ouest,Hybrid,Espèces,1.76,334.0,20.0,1.0,1.0,0
+ORG100578,108.0,21.0,Centre,Prepaid,Mobile Money,3.32,306.0,33.0,0.0,0.0,0
+ORG100107,80.0,31.0,Nord,Prepaid,Mobile Money,1.97,43.0,26.0,1.0,0.0,0
+ORG100468,21.0,80.0,Centre,Prepaid,Espèces,11.80875,227.0,25.0,2.0,0.0,1
+ORG100539,2.0,35.0,Centre,Postpaid,Mobile Money,3.18,401.0,24.0,2.0,1.0,0
+ORG100192,73.0,29.0,Centre,Prepaid,Mobile Money,2.47,192.0,27.0,2.0,1.0,0
+ORG100467,72.0,51.0,Littoral,Prepaid,Espèces,2.32,402.0,27.0,2.0,2.0,0
+ORG100312,14.0,84.0,Littoral,Postpaid,Carte bancaire,11.80875,305.0,23.0,1.0,1.0,0
+ORG100444,61.0,41.0,Littoral,Hybrid,Espèces,1.68,265.0,21.0,0.0,2.0,0
+ORG100506,64.0,54.0,Sud-Ouest,Prepaid,Virement,2.29,211.0,29.0,1.0,1.0,0
+ORG100139,52.0,73.0,Ouest,Postpaid,Mobile Money,1.25,205.0,22.0,2.0,1.0,0
+ORG100141,25.0,23.0,Adamaoua,Prepaid,Mobile Money,5.31,212.0,21.0,3.0,1.0,0
+ORG100239,75.0,75.0,Centre,Postpaid,Espèces,7.49,599.0,27.0,1.0,0.0,0
+ORG100311,81.0,66.0,Littoral,Prepaid,Mobile Money,3.32,276.0,32.0,0.0,0.0,0
+ORG100807,13.0,62.0,Littoral,Postpaid,Carte bancaire,7.87,198.0,26.0,0.0,0.0,0
+ORG100044,8.0,57.0,Nord,Postpaid,Virement,3.92,322.0,28.0,3.0,0.0,0
+ORG100250,21.0,21.0,Centre,Postpaid,Espèces,11.80875,114.0,25.0,3.0,1.0,0
+ORG100542,23.0,79.0,Littoral,Prepaid,Mobile Money,4.49,347.0,28.0,2.0,0.0,0
+ORG100757,46.0,52.0,Centre,Hybrid,Mobile Money,3.8,127.0,25.0,0.0,0.0,0
+ORG100267,41.0,47.0,Littoral,Prepaid,Mobile Money,7.71,491.0,37.0,1.0,1.0,0
+ORG100826,82.0,49.0,Centre,Prepaid,Mobile Money,2.49,170.0,29.0,4.0,1.0,1
+ORG100247,50.0,72.0,Littoral,Prepaid,Carte bancaire,3.32,338.0,25.0,3.0,1.0,0
+ORG100292,115.0,31.0,Centre,Prepaid,Mobile Money,11.80875,180.0,23.0,1.0,0.0,0
+ORG100802,62.0,45.0,Centre,Postpaid,Mobile Money,1.83,68.0,29.0,1.0,0.0,0
+ORG100589,102.0,84.0,Centre,Prepaid,Virement,3.95,30.0,21.0,2.0,1.0,0
+ORG100814,94.0,83.0,Nord,Prepaid,Espèces,5.26,164.0,31.0,1.0,0.0,0
+ORG100323,110.0,37.0,Littoral,Prepaid,Mobile Money,3.02,163.0,26.0,1.0,1.0,0
+ORG100375,11.0,36.0,Littoral,Hybrid,Mobile Money,1.75,99.0,22.0,2.0,0.0,0
+ORG100858,80.0,19.0,Adamaoua,Prepaid,Virement,0.82,194.0,23.0,0.0,1.0,0
+ORG100841,79.0,82.0,Centre,Postpaid,Mobile Money,11.80875,160.0,18.0,0.0,1.0,0
+ORG100259,71.0,40.0,Centre,Prepaid,Mobile Money,2.42,211.0,18.0,1.0,1.0,0
+ORG100060,111.0,26.0,Littoral,Prepaid,Virement,3.32,95.0,23.0,0.0,0.0,0
+ORG100209,94.0,40.0,Ouest,Prepaid,Mobile Money,3.32,211.0,22.0,1.0,0.0,0
+ORG100750,116.0,52.0,Centre,Prepaid,Mobile Money,2.03,339.0,26.0,2.0,0.0,0
+ORG100417,14.0,65.0,Nord,Prepaid,Espèces,4.34,168.0,27.0,2.0,1.0,0
+ORG100086,11.0,46.0,Littoral,Prepaid,Mobile Money,2.71,196.0,28.0,2.0,1.0,1
+ORG100066,109.0,52.0,Littoral,Prepaid,Carte bancaire,7.29,131.0,34.0,1.0,1.0,0
+ORG100331,44.0,52.0,Centre,Prepaid,Espèces,11.80875,87.0,22.0,2.0,0.0,0
+ORG100110,33.0,60.0,Centre,Prepaid,Mobile Money,6.79,151.0,23.0,1.0,1.0,0
+ORG100174,84.0,52.0,Nord,Postpaid,Carte bancaire,4.63,131.0,28.0,0.0,1.0,0
+ORG100493,72.0,52.0,Ouest,Prepaid,Mobile Money,5.92,254.0,25.0,2.0,0.0,0
+ORG100227,70.0,31.0,Ouest,Prepaid,Espèces,1.89,155.0,18.0,0.0,0.0,0
+ORG100852,116.0,24.0,Littoral,Prepaid,Mobile Money,3.12,321.0,27.0,3.0,1.0,0
+ORG100202,59.0,85.0,Nord,Postpaid,Virement,1.29,113.0,25.0,0.0,0.0,0
+ORG100381,113.0,21.0,Littoral,Prepaid,Carte bancaire,4.55,261.0,23.0,1.0,0.0,0
+ORG100265,70.0,43.0,Littoral,Postpaid,Carte bancaire,3.32,538.0,22.0,0.0,1.0,0
+ORG100575,45.0,71.0,Nord,Prepaid,Mobile Money,3.29,982.0,23.0,2.0,1.0,0
+ORG100136,72.0,22.0,Nord,Prepaid,Mobile Money,5.52,200.0,28.0,0.0,1.0,1
+ORG100394,87.0,76.0,Ouest,Postpaid,Espèces,11.80875,572.0,30.0,1.0,1.0,0
+ORG100076,39.0,52.0,Centre,Prepaid,Carte bancaire,1.44,533.0,24.0,1.0,0.0,0
+ORG100137,3.0,77.0,Adamaoua,Prepaid,Mobile Money,2.9,272.0,25.0,1.0,0.0,0
+ORG100165,98.0,52.0,Ouest,Prepaid,Mobile Money,6.64,372.0,26.0,1.0,1.0,0
+ORG100570,114.0,22.0,Littoral,Prepaid,Mobile Money,3.18,303.0,26.0,0.0,1.0,0
+ORG100453,3.0,70.0,Sud-Ouest,Prepaid,Carte bancaire,2.12,238.0,27.0,0.0,0.0,0
+ORG100333,100.0,73.0,Ouest,Hybrid,Mobile Money,1.91,254.0,33.0,1.0,1.0,0
+ORG100497,45.0,41.0,Ouest,Prepaid,Virement,0.9,134.0,33.0,2.0,0.0,0
+ORG100457,76.0,26.0,Centre,Prepaid,Espèces,4.6,544.0,22.0,1.0,0.0,0
+ORG100266,54.0,52.0,Sud-Ouest,Hybrid,Mobile Money,9.68,222.0,26.0,2.0,0.0,0
+ORG100256,82.0,41.0,Nord,Postpaid,Mobile Money,11.80875,86.0,24.0,0.0,2.0,0
+ORG100631,39.0,50.0,Littoral,Postpaid,Espèces,2.97,746.0,16.0,1.0,1.0,1
+ORG100351,5.0,18.0,Littoral,Prepaid,Espèces,1.43,245.0,18.0,0.0,0.0,0
+ORG100660,21.0,58.0,Centre,Postpaid,Virement,1.93,396.0,26.0,0.0,1.0,0
+ORG100208,31.0,44.0,Littoral,Postpaid,Mobile Money,2.79,290.0,26.0,1.0,1.0,0
+ORG100298,34.0,48.0,Littoral,Prepaid,Mobile Money,11.80875,251.0,22.0,3.0,4.0,1
+ORG100198,41.0,55.0,Sud-Ouest,Prepaid,Espèces,6.07,140.0,26.0,0.0,0.0,0
+ORG100827,108.0,77.0,Adamaoua,Prepaid,Carte bancaire,4.18,258.0,36.0,0.0,0.0,0
+ORG100549,82.0,52.0,Littoral,Hybrid,Mobile Money,4.33,280.0,28.0,1.0,1.0,0
+ORG100559,102.0,27.0,Littoral,Prepaid,Mobile Money,1.8,374.0,27.0,2.0,1.0,0
+ORG100620,52.0,34.0,Littoral,Prepaid,Virement,2.9,414.0,20.0,2.0,3.0,0
+ORG100673,11.0,85.0,Ouest,Prepaid,Virement,4.96,385.0,32.0,2.0,1.0,0
+ORG100688,53.0,73.0,Sud-Ouest,Prepaid,Mobile Money,6.1,67.0,23.0,1.0,0.0,1
+ORG100096,28.0,65.0,Nord,Hybrid,Carte bancaire,4.72,153.0,29.0,1.0,1.0,0
+ORG100596,70.0,18.0,Littoral,Prepaid,Espèces,3.32,100.0,27.0,0.0,0.0,0
+ORG100120,53.0,80.0,Centre,Prepaid,Mobile Money,4.08,142.0,23.0,0.0,2.0,0
+ORG100111,94.0,53.0,Ouest,Postpaid,Mobile Money,4.13,208.0,22.0,0.0,1.0,0
+ORG100370,40.0,23.0,Sud-Ouest,Postpaid,Mobile Money,8.13,44.0,24.0,0.0,1.0,0
+ORG100666,60.0,52.0,Centre,Prepaid,Mobile Money,4.81,478.0,17.0,2.0,1.0,0
+ORG100495,49.0,84.0,Centre,Prepaid,Mobile Money,2.65,121.0,27.0,0.0,4.0,1
+ORG100286,19.0,60.0,Nord,Hybrid,Mobile Money,4.35,67.0,18.0,0.0,0.0,0
+ORG100078,68.0,32.0,Littoral,Prepaid,Espèces,1.45,211.0,21.0,2.0,1.0,0
+ORG100716,62.0,68.0,Littoral,Postpaid,Mobile Money,9.37,405.0,18.0,0.0,1.0,0
+ORG100231,103.0,85.0,Littoral,Prepaid,Mobile Money,1.49,257.0,24.0,0.0,1.0,0
+ORG100525,37.0,22.0,Sud-Ouest,Prepaid,Mobile Money,8.92,224.0,35.0,4.0,0.0,1
+ORG100462,90.0,65.0,Centre,Prepaid,Espèces,1.03,241.0,26.0,0.0,3.0,0
+ORG100588,101.0,32.0,Littoral,Hybrid,Mobile Money,4.53,410.0,22.0,0.0,2.0,0
+ORG100512,101.0,52.0,Sud-Ouest,Prepaid,Carte bancaire,11.45,799.0,20.0,0.0,1.0,0
+ORG100082,19.0,39.0,Littoral,Prepaid,Virement,11.80875,263.0,16.0,1.0,1.0,1
+ORG100065,39.0,24.0,Ouest,Prepaid,Espèces,3.32,348.0,19.0,0.0,4.0,0
+ORG100823,78.0,34.0,Sud-Ouest,Prepaid,Espèces,2.08,390.0,18.0,0.0,0.0,1
+ORG100211,86.0,74.0,Littoral,Prepaid,Mobile Money,1.78,68.0,28.0,2.0,1.0,1
+ORG100724,95.0,26.0,Centre,Postpaid,Mobile Money,11.80875,204.0,28.0,1.0,1.0,0
+ORG100327,4.0,49.0,Ouest,Prepaid,Mobile Money,11.80875,112.0,22.0,2.0,1.0,1
+ORG100629,44.0,34.0,Sud-Ouest,Prepaid,Mobile Money,1.43,157.0,30.0,0.0,1.0,0
+ORG100244,76.0,62.0,Adamaoua,Prepaid,Mobile Money,2.04,287.0,21.0,0.0,0.0,0
+ORG100516,106.0,34.0,Littoral,Postpaid,Carte bancaire,4.04,156.0,26.0,2.0,0.0,0
+ORG100049,94.0,48.0,Nord,Postpaid,Espèces,3.64,55.0,21.0,0.0,1.0,0
+ORG100665,84.0,37.0,Littoral,Hybrid,Mobile Money,4.43,162.0,27.0,1.0,0.0,0
+ORG100518,57.0,39.0,Centre,Prepaid,Mobile Money,0.85,125.0,24.0,0.0,0.0,0
+ORG100213,54.0,20.0,Sud-Ouest,Prepaid,Virement,2.51,135.0,27.0,0.0,2.0,0
+ORG100338,24.0,62.0,Ouest,Prepaid,Mobile Money,6.85,475.0,23.0,1.0,2.0,1
+ORG100022,22.0,29.0,Littoral,Prepaid,Mobile Money,1.15,304.0,27.0,1.0,0.0,0
+ORG100751,17.0,29.0,Centre,Prepaid,Mobile Money,6.72,392.0,20.0,1.0,0.0,0
+ORG100581,100.0,61.0,Centre,Postpaid,Mobile Money,11.80875,41.0,21.0,0.0,1.0,0
+ORG100033,67.0,35.0,Littoral,Postpaid,Virement,3.35,230.0,25.0,2.0,0.0,0
+ORG100031,27.0,54.0,Littoral,Postpaid,Virement,1.38,22.0,25.0,1.0,0.0,0
+ORG100682,116.0,59.0,Littoral,Postpaid,Mobile Money,4.71,211.0,35.0,3.0,0.0,0
+ORG100416,117.0,45.0,Ouest,Postpaid,Virement,11.80875,187.0,20.0,1.0,1.0,0
+ORG100535,18.0,82.0,Nord,Prepaid,Mobile Money,3.32,198.0,35.0,0.0,0.0,1
+ORG100412,33.0,64.0,Littoral,Postpaid,Virement,2.06,172.0,29.0,0.0,0.0,0
+ORG100109,85.0,54.0,Adamaoua,Prepaid,Mobile Money,4.07,274.0,30.0,3.0,0.0,0
+ORG100077,27.0,75.0,Littoral,Postpaid,Mobile Money,2.02,326.0,22.0,4.0,0.0,0
+ORG100433,15.0,48.0,Nord,Prepaid,Mobile Money,1.57,262.0,17.0,1.0,0.0,0
+ORG100635,82.0,76.0,Littoral,Prepaid,Carte bancaire,2.75,358.0,19.0,0.0,1.0,0
+ORG100787,83.0,36.0,Nord,Prepaid,Mobile Money,1.57,723.0,28.0,1.0,2.0,0
+ORG100768,16.0,58.0,Littoral,Prepaid,Carte bancaire,1.56,616.0,21.0,2.0,1.0,0
+ORG100439,48.0,76.0,Centre,Prepaid,Carte bancaire,11.80875,267.0,18.0,2.0,1.0,0
+ORG100736,88.0,18.0,Centre,Hybrid,Mobile Money,6.23,633.0,31.0,1.0,0.0,0
+ORG100260,96.0,50.0,Centre,Prepaid,Carte bancaire,10.63,216.0,26.0,1.0,1.0,0
+ORG100319,93.0,62.0,Littoral,Prepaid,Espèces,3.41,346.0,23.0,0.0,0.0,0
+ORG100390,90.0,66.0,Centre,Prepaid,Mobile Money,0.44,300.0,18.0,1.0,0.0,0
+ORG100005,103.0,24.0,Centre,Prepaid,Espèces,1.11,57.0,30.0,0.0,1.0,0
+ORG100054,60.0,52.0,Littoral,Postpaid,Mobile Money,3.19,118.0,27.0,0.0,1.0,0
+ORG100408,113.0,18.0,Centre,Prepaid,Mobile Money,2.86,172.0,28.0,0.0,0.0,0
+ORG100477,2.0,41.0,Ouest,Postpaid,Mobile Money,2.97,35.0,16.0,1.0,0.0,1
+ORG100332,37.0,67.0,Ouest,Postpaid,Carte bancaire,1.28,122.0,16.0,1.0,0.0,0
+ORG100377,90.0,48.0,Centre,Hybrid,Mobile Money,8.38,279.0,19.0,1.0,1.0,0
+ORG100097,82.0,55.0,Nord,Prepaid,Mobile Money,8.65,174.0,26.0,2.0,3.0,0
+ORG100210,31.0,23.0,Centre,Postpaid,Carte bancaire,3.81,383.0,33.0,0.0,0.0,0
+ORG100804,89.0,24.0,Centre,Prepaid,Espèces,4.43,46.0,19.0,1.0,0.0,1
+ORG100582,12.0,44.0,Littoral,Prepaid,Espèces,6.75,72.0,22.0,2.0,1.0,0
+ORG100875,61.0,44.0,Centre,Postpaid,Mobile Money,1.5,158.0,24.0,0.0,0.0,0
+ORG100710,82.0,29.0,Ouest,Prepaid,Virement,3.44,362.0,39.0,1.0,1.0,0
+ORG100792,87.0,46.0,Centre,Postpaid,Mobile Money,2.02,205.0,28.0,1.0,1.0,0
+ORG100025,77.0,70.0,Nord,Prepaid,Mobile Money,2.58,342.0,23.0,2.0,1.0,0
+ORG100084,76.0,20.0,Littoral,Postpaid,Mobile Money,4.21,176.0,26.0,1.0,2.0,0
+ORG100010,63.0,59.0,Sud-Ouest,Prepaid,Mobile Money,3.32,259.0,24.0,1.0,3.0,1
+ORG100796,117.0,18.0,Sud-Ouest,Prepaid,Virement,1.0,741.0,23.0,1.0,0.0,0
+ORG100451,111.0,61.0,Littoral,Prepaid,Espèces,3.11,211.0,21.0,3.0,0.0,0
+ORG100853,28.0,18.0,Ouest,Hybrid,Virement,2.86,190.0,25.0,0.0,2.0,0
+ORG100865,84.0,52.0,Ouest,Prepaid,Mobile Money,3.8,115.0,23.0,4.0,1.0,0
+ORG100650,59.0,20.0,Centre,Prepaid,Mobile Money,4.13,717.0,24.0,2.0,3.0,1
+ORG100118,29.0,78.0,Littoral,Postpaid,Mobile Money,8.44,51.0,23.0,0.0,0.0,0
+ORG100299,2.0,46.0,Littoral,Prepaid,Mobile Money,7.41,118.0,21.0,2.0,0.0,1
+ORG100653,97.0,66.0,Nord,Prepaid,Mobile Money,5.22,211.0,19.0,0.0,1.0,0
+ORG100029,53.0,58.0,Adamaoua,Postpaid,Mobile Money,4.3,74.0,26.0,0.0,0.0,0
+ORG100055,5.0,64.0,Littoral,Prepaid,Mobile Money,9.45,276.0,28.0,1.0,0.0,0
+ORG100429,86.0,79.0,Littoral,Postpaid,Mobile Money,1.87,324.0,27.0,0.0,1.0,0
+ORG100300,44.0,38.0,Sud-Ouest,Postpaid,Carte bancaire,6.41,374.0,19.0,1.0,1.0,0
+ORG100605,64.0,36.0,Littoral,Prepaid,Carte bancaire,2.26,9.0,34.0,0.0,0.0,0
+ORG100309,13.0,53.0,Sud-Ouest,Prepaid,Mobile Money,1.74,116.0,15.0,1.0,1.0,1
+ORG100196,41.0,85.0,Sud-Ouest,Postpaid,Mobile Money,0.84,402.0,23.0,1.0,1.0,0
+ORG100784,57.0,67.0,Sud-Ouest,Prepaid,Espèces,9.55,260.0,20.0,2.0,1.0,0
+ORG100081,52.0,58.0,Adamaoua,Hybrid,Mobile Money,4.01,329.0,33.0,1.0,3.0,0
+ORG100819,120.0,80.0,Centre,Prepaid,Mobile Money,3.32,493.0,22.0,1.0,0.0,0
+ORG100388,107.0,63.0,Ouest,Prepaid,Carte bancaire,1.54,257.0,15.0,0.0,0.0,0
+ORG100866,99.0,78.0,Littoral,Prepaid,Mobile Money,6.58,271.0,27.0,2.0,0.0,0
+ORG100280,33.0,25.0,Sud-Ouest,Hybrid,Mobile Money,5.4,424.0,28.0,1.0,1.0,0
+ORG100800,1.0,52.0,Littoral,Prepaid,Mobile Money,4.2,191.0,19.0,1.0,0.0,1
+ORG100204,55.0,27.0,Centre,Prepaid,Mobile Money,0.81,266.0,25.0,0.0,0.0,0
+ORG100552,100.0,62.0,Centre,Prepaid,Mobile Money,1.47,60.0,27.0,0.0,0.0,0
+ORG100656,92.0,34.0,Littoral,Prepaid,Mobile Money,8.97,633.0,24.0,3.0,2.0,0
+ORG100813,34.0,42.0,Adamaoua,Prepaid,Mobile Money,5.93,360.0,24.0,0.0,0.0,0
+ORG100350,64.0,41.0,Littoral,Prepaid,Mobile Money,1.68,283.0,22.0,0.0,0.0,0
+ORG100545,6.0,49.0,Adamaoua,Prepaid,Mobile Money,2.37,79.0,22.0,2.0,1.0,1
+ORG100367,38.0,23.0,Littoral,Postpaid,Espèces,11.12,131.0,27.0,2.0,2.0,0
+ORG100780,106.0,44.0,Sud-Ouest,Prepaid,Mobile Money,2.32,464.0,30.0,0.0,2.0,0
+ORG100594,38.0,46.0,Littoral,Postpaid,Mobile Money,1.99,563.0,32.0,1.0,0.0,0
+ORG100825,10.0,41.0,Nord,Hybrid,Virement,6.65,90.0,18.0,3.0,1.0,0
+ORG100405,60.0,33.0,Centre,Prepaid,Carte bancaire,2.69,535.0,23.0,0.0,1.0,0
+ORG100059,82.0,26.0,Centre,Prepaid,Mobile Money,1.86,73.0,15.0,0.0,2.0,0
+ORG100398,33.0,72.0,Ouest,Prepaid,Espèces,4.62,181.0,30.0,0.0,0.0,0
+ORG100296,102.0,81.0,Littoral,Prepaid,Espèces,2.47,633.0,25.0,1.0,3.0,0
+ORG100728,59.0,65.0,Centre,Postpaid,Mobile Money,5.33,211.0,24.0,1.0,1.0,1
+ORG100712,88.0,67.0,Littoral,Prepaid,Carte bancaire,5.19,531.0,30.0,1.0,0.0,0
+ORG100544,100.0,71.0,Centre,Prepaid,Espèces,6.54,449.0,26.0,2.0,1.0,0
+ORG100833,17.0,46.0,Ouest,Postpaid,Carte bancaire,4.05,571.0,23.0,0.0,0.0,0
+ORG100007,84.0,53.0,Littoral,Prepaid,Carte bancaire,2.0,34.0,15.0,3.0,1.0,0
+ORG100428,3.0,76.0,Littoral,Prepaid,Mobile Money,11.80875,392.0,26.0,1.0,0.0,1
+ORG100155,80.0,66.0,Littoral,Prepaid,Mobile Money,2.91,84.0,28.0,1.0,0.0,0
+ORG100361,107.0,76.0,Ouest,Postpaid,Espèces,4.88,348.0,30.0,1.0,0.0,0
+ORG100442,15.0,23.0,Ouest,Postpaid,Espèces,7.52,24.0,26.0,2.0,0.0,0
+ORG100101,24.0,59.0,Centre,Prepaid,Virement,2.6,430.0,22.0,0.0,4.0,0
+ORG100199,116.0,31.0,Adamaoua,Prepaid,Mobile Money,11.80875,719.0,28.0,1.0,5.0,0
+ORG100670,115.0,29.0,Nord,Hybrid,Carte bancaire,1.85,58.0,23.0,1.0,0.0,0
+ORG100711,63.0,62.0,Littoral,Prepaid,Espèces,3.18,105.0,19.0,2.0,1.0,0
+ORG100598,75.0,25.0,Littoral,Prepaid,Mobile Money,3.32,276.0,19.0,1.0,0.0,0
+ORG100597,94.0,37.0,Ouest,Prepaid,Mobile Money,4.67,219.0,35.0,1.0,2.0,0
+ORG100707,69.0,44.0,Adamaoua,Prepaid,Mobile Money,8.54,57.0,34.0,2.0,0.0,0
+ORG100254,79.0,54.0,Ouest,Prepaid,Mobile Money,0.76,82.0,25.0,1.0,0.0,0
+ORG100482,30.0,48.0,Littoral,Prepaid,Espèces,11.80875,279.0,28.0,0.0,0.0,0
+ORG100328,17.0,76.0,Centre,Prepaid,Mobile Money,2.44,400.0,22.0,0.0,0.0,0
+ORG100002,79.0,31.0,Littoral,Postpaid,Mobile Money,1.43,151.0,24.0,3.0,0.0,0
+ORG100591,109.0,51.0,Centre,Prepaid,Mobile Money,4.69,89.0,36.0,1.0,2.0,0
+ORG100847,6.0,65.0,Nord,Postpaid,Espèces,3.32,33.0,17.0,2.0,1.0,0
+ORG100652,24.0,25.0,Nord,Postpaid,Mobile Money,11.80875,99.0,18.0,0.0,2.0,1
+ORG100425,24.0,53.0,Centre,Postpaid,Mobile Money,5.42,321.0,18.0,2.0,1.0,0
+ORG100158,61.0,43.0,Ouest,Prepaid,Mobile Money,3.49,56.0,31.0,1.0,1.0,0
+ORG100527,17.0,35.0,Sud-Ouest,Prepaid,Carte bancaire,4.45,390.0,27.0,1.0,2.0,0
+ORG100851,96.0,52.0,Sud-Ouest,Hybrid,Mobile Money,3.05,152.0,19.0,1.0,2.0,0
+ORG100731,50.0,85.0,Littoral,Postpaid,Carte bancaire,3.5,79.0,30.0,1.0,0.0,1
+ORG100346,119.0,67.0,Ouest,Prepaid,Espèces,3.98,211.0,27.0,1.0,1.0,0
+ORG100445,80.0,48.0,Nord,Prepaid,Mobile Money,3.32,162.0,20.0,0.0,1.0,0
+ORG100314,29.0,60.0,Nord,Postpaid,Mobile Money,2.7,155.0,24.0,2.0,0.0,0
+ORG100449,34.0,54.0,Adamaoua,Prepaid,Virement,0.65,126.0,26.0,2.0,0.0,0
+ORG100532,18.0,47.0,Ouest,Prepaid,Mobile Money,1.9,381.0,21.0,0.0,1.0,1
+ORG100420,112.0,63.0,Adamaoua,Prepaid,Mobile Money,3.42,112.0,20.0,0.0,1.0,0
+ORG100844,0.0,25.0,Centre,Prepaid,Mobile Money,3.31,931.0,20.0,1.0,1.0,0
+ORG100790,11.0,84.0,Adamaoua,Postpaid,Mobile Money,3.6,435.0,25.0,2.0,2.0,0
+ORG100485,28.0,77.0,Littoral,Prepaid,Espèces,11.80875,305.0,22.0,0.0,0.0,1
+ORG100290,97.0,41.0,Nord,Hybrid,Mobile Money,3.54,367.0,29.0,1.0,1.0,0
+ORG100667,104.0,54.0,Centre,Postpaid,Espèces,6.25,161.0,35.0,1.0,1.0,0
+ORG100212,95.0,69.0,Nord,Postpaid,Mobile Money,11.80875,168.0,23.0,0.0,0.0,0
+ORG100079,81.0,82.0,Adamaoua,Postpaid,Mobile Money,0.95,146.0,26.0,1.0,0.0,0
+ORG100148,99.0,52.0,Sud-Ouest,Prepaid,Mobile Money,3.32,667.0,23.0,0.0,1.0,0
+ORG100368,2.0,71.0,Littoral,Postpaid,Carte bancaire,2.47,228.0,35.0,0.0,2.0,0
+ORG100409,1.0,52.0,Centre,Hybrid,Espèces,2.33,210.0,14.0,1.0,1.0,0
+ORG100281,58.0,19.0,Sud-Ouest,Prepaid,Virement,3.52,350.0,27.0,0.0,0.0,0
+ORG100422,92.0,34.0,Ouest,Postpaid,Mobile Money,4.04,184.0,20.0,0.0,2.0,0
+ORG100507,29.0,84.0,Littoral,Prepaid,Mobile Money,1.48,295.0,26.0,2.0,2.0,1
+ORG100133,67.0,20.0,Littoral,Prepaid,Mobile Money,1.63,30.0,29.0,0.0,3.0,0
+ORG100483,96.0,52.0,Littoral,Prepaid,Espèces,6.69,31.0,26.0,1.0,0.0,0
+ORG100554,119.0,82.0,Adamaoua,Prepaid,Mobile Money,1.4,471.0,21.0,0.0,0.0,0
+ORG100359,90.0,77.0,Centre,Prepaid,Virement,2.68,211.0,15.0,1.0,2.0,0
+ORG100876,65.0,45.0,Littoral,Postpaid,Mobile Money,7.75,437.0,19.0,0.0,0.0,0
+ORG100859,96.0,32.0,Nord,Prepaid,Virement,6.64,278.0,21.0,1.0,2.0,0
+ORG100537,13.0,58.0,Centre,Prepaid,Mobile Money,2.85,389.0,22.0,3.0,2.0,1
+ORG100302,1.0,58.0,Adamaoua,Prepaid,Mobile Money,1.49,397.0,22.0,1.0,0.0,0
+ORG100447,115.0,46.0,Ouest,Hybrid,Mobile Money,3.4,253.0,18.0,0.0,2.0,0
+ORG100687,71.0,67.0,Ouest,Prepaid,Virement,3.32,116.0,27.0,1.0,0.0,0
+ORG100305,16.0,46.0,Centre,Prepaid,Virement,4.16,435.0,20.0,0.0,0.0,0
+ORG100172,93.0,52.0,Littoral,Prepaid,Virement,3.32,228.0,34.0,1.0,1.0,0
+ORG100528,110.0,71.0,Adamaoua,Prepaid,Espèces,9.84,145.0,26.0,1.0,2.0,0
+ORG100326,28.0,71.0,Sud-Ouest,Prepaid,Mobile Money,4.86,333.0,32.0,1.0,1.0,0
+ORG100344,109.0,37.0,Littoral,Prepaid,Mobile Money,3.32,300.0,22.0,0.0,0.0,0
+ORG100822,16.0,80.0,Centre,Postpaid,Mobile Money,1.64,193.0,25.0,2.0,0.0,1
+ORG100090,52.0,33.0,Ouest,Prepaid,Mobile Money,2.71,213.0,23.0,0.0,0.0,0
+ORG100878,66.0,58.0,Littoral,Postpaid,Mobile Money,11.80875,68.0,30.0,1.0,1.0,0
+ORG100181,18.0,80.0,Littoral,Prepaid,Mobile Money,2.92,211.0,23.0,0.0,0.0,1
+ORG100490,112.0,83.0,Littoral,Postpaid,Espèces,4.26,428.0,19.0,2.0,1.0,0
+ORG100820,2.0,76.0,Adamaoua,Postpaid,Carte bancaire,2.12,659.0,22.0,0.0,3.0,1
+ORG100069,56.0,71.0,Adamaoua,Postpaid,Mobile Money,9.47,449.0,28.0,1.0,0.0,0
+ORG100291,32.0,39.0,Centre,Prepaid,Mobile Money,1.07,191.0,20.0,1.0,2.0,1
+ORG100131,66.0,44.0,Ouest,Prepaid,Mobile Money,1.12,72.0,30.0,3.0,0.0,0
+ORG100722,102.0,58.0,Littoral,Prepaid,Espèces,1.95,530.0,30.0,1.0,0.0,0
+ORG100135,36.0,21.0,Sud-Ouest,Prepaid,Mobile Money,3.32,81.0,25.0,1.0,1.0,0
+ORG100164,50.0,26.0,Littoral,Postpaid,Mobile Money,4.48,206.0,26.0,0.0,0.0,0
+ORG100028,65.0,84.0,Adamaoua,Prepaid,Mobile Money,4.55,58.0,29.0,0.0,2.0,0
+ORG100513,98.0,52.0,Ouest,Postpaid,Mobile Money,3.11,102.0,36.0,2.0,1.0,0
+ORG100193,43.0,46.0,Ouest,Prepaid,Espèces,7.55,569.0,22.0,3.0,0.0,1
+ORG100531,20.0,61.0,Littoral,Postpaid,Mobile Money,1.06,174.0,24.0,0.0,0.0,0
+ORG100583,6.0,52.0,Nord,Prepaid,Mobile Money,1.93,240.0,23.0,0.0,2.0,0
+ORG100169,2.0,23.0,Littoral,Prepaid,Espèces,4.04,579.0,25.0,1.0,2.0,0
+ORG100396,5.0,68.0,Centre,Postpaid,Mobile Money,1.93,103.0,17.0,0.0,0.0,0
+ORG100140,118.0,21.0,Centre,Prepaid,Mobile Money,2.29,161.0,26.0,0.0,3.0,0
+ORG100173,87.0,46.0,Ouest,Prepaid,Carte bancaire,3.84,153.0,21.0,1.0,0.0,1
+ORG100006,10.0,52.0,Adamaoua,Postpaid,Carte bancaire,11.80875,691.0,26.0,0.0,1.0,0
+ORG100587,11.0,48.0,Littoral,Prepaid,Mobile Money,6.09,361.0,24.0,0.0,1.0,0
+ORG100835,93.0,24.0,Littoral,Prepaid,Mobile Money,2.57,351.0,19.0,1.0,0.0,0
+ORG100073,15.0,84.0,Centre,Hybrid,Carte bancaire,2.74,230.0,23.0,1.0,1.0,0
+ORG100684,20.0,84.0,Centre,Postpaid,Virement,4.44,387.0,27.0,2.0,2.0,1
+ORG100487,64.0,48.0,Centre,Postpaid,Espèces,2.28,30.0,32.0,0.0,1.0,0
+ORG100746,64.0,79.0,Sud-Ouest,Prepaid,Virement,1.44,188.0,21.0,1.0,0.0,0
+ORG100145,103.0,51.0,Ouest,Prepaid,Mobile Money,11.80875,211.0,28.0,1.0,0.0,0
+ORG100234,59.0,51.0,Sud-Ouest,Prepaid,Mobile Money,3.09,356.0,29.0,3.0,0.0,0
+ORG100220,15.0,30.0,Littoral,Prepaid,Mobile Money,5.19,109.0,30.0,2.0,1.0,1
+ORG100464,0.0,58.0,Littoral,Postpaid,Mobile Money,3.32,160.0,23.0,1.0,0.0,0
+ORG100404,60.0,60.0,Ouest,Prepaid,Mobile Money,4.76,266.0,23.0,2.0,3.0,1
+ORG100132,10.0,51.0,Sud-Ouest,Postpaid,Mobile Money,0.97,98.0,27.0,0.0,1.0,0
+ORG100872,13.0,59.0,Adamaoua,Prepaid,Virement,11.80875,234.0,23.0,2.0,1.0,0
+ORG100708,57.0,19.0,Centre,Prepaid,Carte bancaire,11.80875,294.0,26.0,1.0,1.0,0
+ORG100185,53.0,63.0,Sud-Ouest,Hybrid,Mobile Money,0.41,211.0,25.0,1.0,0.0,0
+ORG100041,91.0,54.0,Littoral,Prepaid,Mobile Money,4.4,48.0,27.0,2.0,0.0,0
+ORG100557,105.0,81.0,Littoral,Prepaid,Mobile Money,10.18,211.0,22.0,5.0,1.0,0
+ORG100108,57.0,47.0,Littoral,Prepaid,Mobile Money,1.22,125.0,32.0,2.0,2.0,1
+ORG100584,48.0,22.0,Littoral,Prepaid,Mobile Money,5.0,29.0,27.0,1.0,0.0,0
+ORG100056,66.0,45.0,Sud-Ouest,Prepaid,Mobile Money,0.69,237.0,24.0,0.0,1.0,1
+ORG100334,55.0,47.0,Littoral,Postpaid,Virement,4.64,199.0,21.0,5.0,2.0,0
+ORG100360,102.0,85.0,Littoral,Prepaid,Mobile Money,2.35,170.0,22.0,0.0,0.0,0
+ORG100514,116.0,38.0,Centre,Prepaid,Carte bancaire,9.17,211.0,21.0,0.0,1.0,0
+ORG100024,94.0,24.0,Littoral,Hybrid,Mobile Money,2.73,211.0,24.0,3.0,1.0,0
+ORG100657,76.0,24.0,Centre,Postpaid,Mobile Money,3.7,236.0,15.0,1.0,2.0,0
+ORG100754,67.0,36.0,Nord,Hybrid,Mobile Money,1.7,247.0,23.0,2.0,0.0,0
+ORG100734,25.0,85.0,Littoral,Prepaid,Mobile Money,4.53,549.0,26.0,2.0,1.0,1
+ORG100051,23.0,28.0,Adamaoua,Prepaid,Mobile Money,1.7,383.0,17.0,2.0,1.0,0
+ORG100760,21.0,38.0,Centre,Postpaid,Espèces,7.34,62.0,25.0,2.0,1.0,1
+ORG100838,1.0,67.0,Ouest,Postpaid,Mobile Money,2.56,221.0,29.0,0.0,2.0,1
+ORG100601,94.0,29.0,Adamaoua,Prepaid,Mobile Money,1.84,145.0,28.0,0.0,0.0,0
+ORG100264,119.0,75.0,Sud-Ouest,Prepaid,Carte bancaire,2.12,395.0,25.0,0.0,1.0,0
+ORG100843,4.0,48.0,Littoral,Postpaid,Mobile Money,2.43,323.0,21.0,3.0,1.0,1
+ORG100714,111.0,66.0,Littoral,Postpaid,Carte bancaire,3.86,190.0,27.0,0.0,2.0,0
+ORG100426,104.0,41.0,Adamaoua,Prepaid,Mobile Money,2.15,134.0,28.0,1.0,0.0,0
+ORG100365,62.0,34.0,Littoral,Prepaid,Mobile Money,0.83,74.0,19.0,0.0,0.0,0
+ORG100018,101.0,78.0,Centre,Postpaid,Mobile Money,1.0,211.0,25.0,1.0,0.0,0
+ORG100743,32.0,44.0,Littoral,Prepaid,Carte bancaire,3.32,211.0,25.0,1.0,0.0,0
+ORG100519,71.0,30.0,Littoral,Prepaid,Mobile Money,10.41,660.0,19.0,0.0,1.0,1
+ORG100352,36.0,26.0,Centre,Prepaid,Carte bancaire,1.82,211.0,24.0,0.0,1.0,0
+ORG100083,100.0,80.0,Ouest,Postpaid,Mobile Money,1.95,162.0,28.0,1.0,2.0,0
+ORG100061,90.0,84.0,Nord,Hybrid,Mobile Money,3.15,311.0,24.0,2.0,1.0,0
+ORG100272,18.0,75.0,Littoral,Postpaid,Espèces,1.13,25.0,24.0,3.0,0.0,0
+ORG100285,113.0,60.0,Centre,Prepaid,Carte bancaire,4.61,188.0,37.0,2.0,0.0,0
+ORG100465,116.0,22.0,Littoral,Postpaid,Mobile Money,6.52,308.0,35.0,0.0,0.0,0
+ORG100481,100.0,38.0,Littoral,Postpaid,Mobile Money,1.34,152.0,19.0,1.0,2.0,0
+ORG100012,89.0,21.0,Littoral,Prepaid,Mobile Money,2.76,141.0,24.0,0.0,0.0,0
+ORG100182,60.0,61.0,Ouest,Postpaid,Carte bancaire,10.31,173.0,27.0,0.0,0.0,0
+ORG100692,112.0,72.0,Littoral,Prepaid,Mobile Money,9.3,248.0,22.0,2.0,0.0,0
+ORG100585,111.0,52.0,Adamaoua,Postpaid,Mobile Money,4.08,321.0,21.0,2.0,0.0,0
+ORG100223,24.0,81.0,Adamaoua,Prepaid,Mobile Money,1.74,23.0,24.0,2.0,0.0,0
+ORG100523,99.0,18.0,Sud-Ouest,Prepaid,Mobile Money,2.91,276.0,23.0,2.0,0.0,0
+ORG100644,93.0,80.0,Littoral,Prepaid,Espèces,4.45,578.0,18.0,2.0,1.0,0
+ORG100536,55.0,52.0,Centre,Prepaid,Carte bancaire,1.09,516.0,24.0,1.0,0.0,0
+ORG100568,77.0,34.0,Adamaoua,Prepaid,Mobile Money,3.93,333.0,23.0,0.0,0.0,0
+ORG100533,34.0,76.0,Sud-Ouest,Prepaid,Virement,1.49,195.0,20.0,1.0,1.0,0
+ORG100732,111.0,52.0,Ouest,Hybrid,Mobile Money,6.53,433.0,36.0,2.0,0.0,0
+ORG100176,86.0,64.0,Ouest,Prepaid,Mobile Money,3.13,244.0,21.0,2.0,0.0,0
+ORG100636,28.0,66.0,Ouest,Prepaid,Mobile Money,3.86,107.0,28.0,0.0,1.0,0
+ORG100764,43.0,74.0,Nord,Hybrid,Mobile Money,3.1,396.0,24.0,0.0,0.0,0
+ORG100432,99.0,58.0,Littoral,Postpaid,Mobile Money,3.64,277.0,30.0,2.0,1.0,0
+ORG100163,49.0,52.0,Sud-Ouest,Postpaid,Carte bancaire,5.25,409.0,20.0,2.0,1.0,0
+ORG100248,95.0,69.0,Littoral,Postpaid,Espèces,4.24,211.0,28.0,1.0,0.0,0
+ORG100580,11.0,25.0,Ouest,Prepaid,Mobile Money,1.82,165.0,24.0,1.0,1.0,0
+ORG100806,65.0,78.0,Sud-Ouest,Postpaid,Mobile Money,3.08,52.0,23.0,1.0,0.0,0
+ORG100074,83.0,46.0,Ouest,Prepaid,Espèces,1.74,51.0,22.0,1.0,0.0,0
+ORG100113,55.0,83.0,Adamaoua,Postpaid,Mobile Money,10.42,211.0,26.0,1.0,0.0,0
+ORG100797,55.0,20.0,Nord,Prepaid,Carte bancaire,2.84,220.0,29.0,3.0,0.0,1
+ORG100530,72.0,71.0,Nord,Hybrid,Carte bancaire,6.12,233.0,18.0,2.0,1.0,0
+ORG100104,96.0,71.0,Nord,Hybrid,Virement,1.93,50.0,33.0,0.0,2.0,0
+ORG100114,61.0,52.0,Littoral,Prepaid,Espèces,2.6,239.0,20.0,1.0,0.0,0
+ORG100382,114.0,43.0,Adamaoua,Postpaid,Mobile Money,11.80875,91.0,24.0,1.0,0.0,0
+ORG100092,101.0,56.0,Centre,Hybrid,Mobile Money,1.11,114.0,26.0,0.0,0.0,0
+ORG100576,112.0,39.0,Ouest,Postpaid,Espèces,2.58,61.0,23.0,0.0,1.0,0
+ORG100089,100.0,28.0,Centre,Prepaid,Espèces,4.31,429.0,22.0,1.0,3.0,0
+ORG100336,116.0,55.0,Littoral,Postpaid,Mobile Money,11.80875,439.0,26.0,0.0,1.0,0
+ORG100805,94.0,70.0,Nord,Postpaid,Mobile Money,5.89,273.0,21.0,2.0,0.0,0
+ORG100839,110.0,54.0,Centre,Prepaid,Carte bancaire,2.93,147.0,30.0,0.0,0.0,0
+ORG100850,118.0,72.0,Nord,Postpaid,Espèces,3.04,168.0,32.0,1.0,1.0,0
+ORG100755,52.0,67.0,Nord,Prepaid,Mobile Money,3.32,458.0,22.0,2.0,1.0,0
+ORG100543,21.0,36.0,Nord,Prepaid,Mobile Money,11.80875,433.0,21.0,1.0,0.0,1
+ORG100558,95.0,47.0,Littoral,Prepaid,Mobile Money,3.34,263.0,22.0,0.0,1.0,0
+ORG100094,108.0,56.0,Littoral,Postpaid,Carte bancaire,2.02,115.0,25.0,2.0,2.0,0
+ORG100011,118.0,52.0,Littoral,Postpaid,Virement,0.98,278.0,24.0,1.0,0.0,0
+ORG100448,63.0,72.0,Adamaoua,Hybrid,Mobile Money,2.72,116.0,29.0,3.0,2.0,0
+ORG100043,42.0,46.0,Ouest,Prepaid,Mobile Money,3.32,41.0,23.0,3.0,2.0,0
+ORG100042,84.0,38.0,Sud-Ouest,Postpaid,Mobile Money,8.0,129.0,25.0,0.0,1.0,0
+ORG100329,67.0,23.0,Littoral,Prepaid,Espèces,11.80875,211.0,33.0,3.0,1.0,1
+ORG100167,20.0,52.0,Littoral,Postpaid,Mobile Money,5.32,172.0,28.0,1.0,0.0,0
+ORG100798,38.0,72.0,Littoral,Postpaid,Mobile Money,3.32,223.0,25.0,0.0,0.0,0
+ORG100547,71.0,29.0,Littoral,Postpaid,Espèces,1.09,120.0,23.0,0.0,1.0,0
+ORG100753,113.0,30.0,Littoral,Postpaid,Mobile Money,3.21,313.0,20.0,0.0,0.0,0
+ORG100100,100.0,62.0,Adamaoua,Prepaid,Mobile Money,1.45,224.0,21.0,0.0,1.0,1
+ORG100178,108.0,65.0,Ouest,Prepaid,Mobile Money,0.56,202.0,25.0,2.0,1.0,0
+ORG100593,118.0,33.0,Centre,Postpaid,Carte bancaire,11.80875,143.0,34.0,4.0,1.0,0
+ORG100803,111.0,81.0,Ouest,Postpaid,Espèces,3.32,724.0,28.0,2.0,0.0,0
+ORG100603,16.0,25.0,Sud-Ouest,Prepaid,Mobile Money,4.3,105.0,29.0,0.0,0.0,0
+ORG100177,19.0,27.0,Littoral,Hybrid,Espèces,3.08,87.0,19.0,1.0,1.0,0
+ORG100478,80.0,31.0,Littoral,Prepaid,Espèces,5.98,436.0,27.0,1.0,0.0,0
+ORG100618,7.0,39.0,Centre,Postpaid,Espèces,5.39,211.0,28.0,0.0,0.0,0
+ORG100816,5.0,30.0,Adamaoua,Prepaid,Mobile Money,2.51,375.0,37.0,0.0,2.0,0
+ORG100625,28.0,40.0,Littoral,Hybrid,Mobile Money,6.34,364.0,33.0,0.0,0.0,0
+ORG100383,29.0,82.0,Centre,Postpaid,Espèces,4.55,301.0,24.0,0.0,0.0,0
+ORG100257,12.0,52.0,Sud-Ouest,Prepaid,Mobile Money,3.32,381.0,23.0,1.0,0.0,0
+ORG100456,17.0,27.0,Nord,Postpaid,Mobile Money,0.55,82.0,15.0,1.0,0.0,1
+ORG100335,97.0,62.0,Littoral,Postpaid,Mobile Money,4.56,335.0,19.0,3.0,0.0,0
+ORG100836,97.0,68.0,Littoral,Postpaid,Mobile Money,1.42,154.0,20.0,3.0,1.0,0
+ORG100015,95.0,18.0,Centre,Postpaid,Carte bancaire,0.93,137.0,31.0,2.0,1.0,0
+ORG100003,53.0,19.0,Littoral,Postpaid,Mobile Money,5.48,95.0,29.0,1.0,1.0,0
+ORG100842,110.0,56.0,Sud-Ouest,Prepaid,Mobile Money,0.55,212.0,26.0,1.0,0.0,0
+ORG100697,71.0,53.0,Centre,Prepaid,Carte bancaire,0.85,484.0,35.0,0.0,0.0,1
+ORG100494,35.0,54.0,Centre,Prepaid,Espèces,2.45,854.0,17.0,0.0,1.0,0
+ORG100430,10.0,38.0,Littoral,Prepaid,Espèces,3.6,23.0,22.0,0.0,2.0,0
+ORG100393,72.0,18.0,Sud-Ouest,Prepaid,Mobile Money,2.39,123.0,22.0,0.0,1.0,0
+ORG100222,85.0,79.0,Centre,Prepaid,Mobile Money,5.14,308.0,33.0,2.0,0.0,0
+ORG100179,60.0,69.0,Centre,Hybrid,Mobile Money,2.79,128.0,26.0,1.0,1.0,0
+ORG100737,40.0,80.0,Nord,Hybrid,Mobile Money,3.32,211.0,19.0,0.0,0.0,1
+ORG100436,68.0,36.0,Centre,Postpaid,Espèces,4.84,431.0,29.0,1.0,1.0,1
+ORG100324,117.0,83.0,Centre,Hybrid,Carte bancaire,10.01,385.0,25.0,1.0,0.0,0
+ORG100741,92.0,57.0,Centre,Prepaid,Mobile Money,1.62,72.0,27.0,1.0,2.0,0
+ORG100009,11.0,68.0,Nord,Prepaid,Carte bancaire,5.55,434.0,27.0,3.0,0.0,1
+ORG100249,5.0,59.0,Adamaoua,Prepaid,Carte bancaire,2.95,119.0,21.0,2.0,1.0,1
+ORG100356,18.0,70.0,Centre,Prepaid,Virement,4.96,353.0,26.0,3.0,0.0,1
+ORG100221,55.0,34.0,Littoral,Postpaid,Mobile Money,1.99,449.0,28.0,1.0,2.0,0
+ORG100611,55.0,55.0,Sud-Ouest,Prepaid,Espèces,1.17,211.0,25.0,2.0,0.0,0
+ORG100785,71.0,69.0,Centre,Postpaid,Mobile Money,4.51,317.0,25.0,1.0,1.0,0
+ORG100538,65.0,63.0,Centre,Prepaid,Espèces,1.0,302.0,16.0,0.0,1.0,0
+ORG100340,76.0,83.0,Sud-Ouest,Prepaid,Mobile Money,5.83,615.0,22.0,1.0,0.0,0
+ORG100431,89.0,66.0,Ouest,Hybrid,Mobile Money,1.0,199.0,30.0,0.0,2.0,0
+ORG100761,66.0,41.0,Littoral,Postpaid,Mobile Money,4.67,394.0,15.0,2.0,1.0,0
+ORG100529,111.0,57.0,Littoral,Postpaid,Carte bancaire,3.32,73.0,35.0,1.0,1.0,0
+ORG100203,84.0,85.0,Centre,Prepaid,Mobile Money,5.16,191.0,31.0,2.0,1.0,0
+ORG100237,52.0,36.0,Sud-Ouest,Prepaid,Mobile Money,2.8,255.0,23.0,1.0,1.0,0
+ORG100093,46.0,41.0,Ouest,Prepaid,Mobile Money,1.74,242.0,17.0,2.0,0.0,0
+ORG100534,69.0,50.0,Adamaoua,Prepaid,Carte bancaire,5.94,123.0,16.0,1.0,1.0,0
+ORG100789,1.0,66.0,Nord,Prepaid,Espèces,11.80875,353.0,20.0,0.0,1.0,0
+ORG100569,69.0,56.0,Centre,Prepaid,Mobile Money,4.51,572.0,20.0,0.0,1.0,0
+ORG100284,53.0,80.0,Littoral,Prepaid,Virement,2.21,219.0,24.0,1.0,0.0,0
+ORG100184,59.0,18.0,Centre,Hybrid,Mobile Money,1.72,36.0,19.0,1.0,1.0,0
+ORG100735,81.0,36.0,Littoral,Prepaid,Mobile Money,2.16,95.0,25.0,1.0,2.0,0
+ORG100434,52.0,44.0,Sud-Ouest,Prepaid,Mobile Money,2.33,143.0,26.0,1.0,1.0,0
+ORG100500,13.0,33.0,Littoral,Postpaid,Virement,9.25,192.0,35.0,0.0,1.0,0
+ORG100153,35.0,47.0,Centre,Prepaid,Carte bancaire,1.54,216.0,22.0,2.0,0.0,1
+ORG100075,57.0,28.0,Ouest,Postpaid,Virement,1.5,448.0,29.0,0.0,0.0,0
+ORG100450,116.0,85.0,Sud-Ouest,Prepaid,Mobile Money,8.15,204.0,11.0,0.0,0.0,0
+ORG100669,15.0,49.0,Littoral,Postpaid,Mobile Money,5.56,276.0,22.0,0.0,3.0,0
+ORG100877,90.0,18.0,Littoral,Postpaid,Mobile Money,1.0,49.0,16.0,1.0,0.0,0
+ORG100277,94.0,75.0,Sud-Ouest,Prepaid,Mobile Money,3.08,293.0,31.0,2.0,0.0,0
+ORG100068,9.0,47.0,Littoral,Postpaid,Mobile Money,1.71,261.0,23.0,1.0,0.0,0
+ORG100446,37.0,66.0,Centre,Prepaid,Mobile Money,2.28,399.0,27.0,1.0,0.0,0
+ORG100752,10.0,60.0,Adamaoua,Prepaid,Mobile Money,3.27,301.0,35.0,1.0,2.0,0
+ORG100188,28.0,53.0,Adamaoua,Postpaid,Mobile Money,2.21,207.0,28.0,2.0,0.0,1
+ORG100271,2.0,52.0,Littoral,Postpaid,Mobile Money,5.09,342.0,27.0,1.0,2.0,1
+ORG100705,68.0,68.0,Littoral,Prepaid,Mobile Money,2.49,601.0,22.0,2.0,0.0,0
+ORG100678,63.0,80.0,Sud-Ouest,Prepaid,Espèces,4.74,372.0,22.0,1.0,1.0,0
+ORG100236,80.0,23.0,Littoral,Prepaid,Mobile Money,2.6,166.0,21.0,0.0,1.0,0
+ORG100088,92.0,50.0,Sud-Ouest,Prepaid,Espèces,6.17,188.0,28.0,1.0,0.0,0
+ORG100857,6.0,48.0,Littoral,Prepaid,Carte bancaire,1.43,219.0,29.0,1.0,2.0,1
+ORG100117,16.0,55.0,Littoral,Prepaid,Espèces,1.7,347.0,17.0,2.0,1.0,0
+ORG100125,68.0,36.0,Ouest,Prepaid,Carte bancaire,11.1,175.0,21.0,4.0,3.0,1
+ORG100810,5.0,64.0,Ouest,Prepaid,Mobile Money,2.24,334.0,26.0,1.0,2.0,1
+ORG100289,57.0,52.0,Centre,Prepaid,Virement,8.7,211.0,20.0,1.0,0.0,0
+ORG100238,37.0,34.0,Littoral,Prepaid,Mobile Money,1.52,185.0,23.0,0.0,0.0,0
+ORG100000,10.0,67.0,Centre,Prepaid,Mobile Money,3.32,95.0,23.0,1.0,1.0,0
+ORG100730,88.0,29.0,Littoral,Prepaid,Virement,3.21,175.0,28.0,1.0,2.0,0
+ORG100395,105.0,68.0,Centre,Prepaid,Mobile Money,1.88,278.0,29.0,1.0,2.0,0
+ORG100541,6.0,63.0,Littoral,Prepaid,Mobile Money,5.07,96.0,29.0,0.0,0.0,0
+ORG100126,9.0,72.0,Ouest,Postpaid,Mobile Money,7.2,27.0,23.0,1.0,2.0,1
+ORG100278,7.0,54.0,Littoral,Prepaid,Mobile Money,4.97,266.0,28.0,0.0,0.0,0
+ORG100706,0.0,41.0,Littoral,Prepaid,Mobile Money,4.32,175.0,23.0,0.0,3.0,0
+ORG100116,4.0,68.0,Centre,Prepaid,Mobile Money,3.32,98.0,27.0,1.0,0.0,0
+ORG100473,56.0,25.0,Ouest,Prepaid,Mobile Money,3.32,211.0,30.0,0.0,0.0,0
+ORG100228,66.0,37.0,Adamaoua,Postpaid,Mobile Money,1.85,41.0,23.0,0.0,0.0,0
+ORG100633,45.0,51.0,Littoral,Postpaid,Mobile Money,7.62,346.0,30.0,1.0,0.0,1
+ORG100668,111.0,60.0,Centre,Prepaid,Mobile Money,1.21,223.0,22.0,1.0,0.0,0
+ORG100057,18.0,80.0,Littoral,Prepaid,Mobile Money,3.18,175.0,21.0,0.0,0.0,1
+ORG100526,111.0,56.0,Adamaoua,Postpaid,Carte bancaire,4.26,27.0,26.0,1.0,0.0,0
+ORG100274,50.0,41.0,Nord,Hybrid,Mobile Money,4.23,115.0,22.0,1.0,0.0,0
+ORG100318,113.0,69.0,Nord,Postpaid,Carte bancaire,2.52,75.0,18.0,4.0,0.0,0
+ORG100616,30.0,35.0,Adamaoua,Hybrid,Espèces,1.48,38.0,24.0,0.0,1.0,0
+ORG100144,120.0,40.0,Centre,Prepaid,Virement,3.32,158.0,37.0,2.0,0.0,0
+ORG100794,52.0,52.0,Ouest,Postpaid,Mobile Money,3.32,81.0,18.0,1.0,0.0,0
+ORG100864,102.0,66.0,Centre,Prepaid,Carte bancaire,2.04,116.0,24.0,0.0,0.0,1
+ORG100655,64.0,50.0,Sud-Ouest,Postpaid,Espèces,0.38,346.0,28.0,0.0,0.0,0
+ORG100369,93.0,62.0,Littoral,Postpaid,Mobile Money,4.19,269.0,24.0,1.0,3.0,0
+ORG100268,74.0,79.0,Littoral,Postpaid,Carte bancaire,4.78,83.0,26.0,1.0,0.0,0
+ORG100634,22.0,49.0,Littoral,Postpaid,Carte bancaire,1.28,369.0,23.0,0.0,1.0,0
+ORG100307,67.0,29.0,Sud-Ouest,Prepaid,Espèces,0.65,161.0,27.0,0.0,0.0,0
+ORG100423,70.0,52.0,Littoral,Prepaid,Espèces,3.32,205.0,29.0,0.0,0.0,0
+ORG100310,80.0,61.0,Littoral,Prepaid,Mobile Money,0.68,248.0,28.0,3.0,0.0,0
+ORG100354,117.0,20.0,Littoral,Prepaid,Mobile Money,3.25,323.0,32.0,0.0,0.0,0
+ORG100046,53.0,65.0,Centre,Postpaid,Espèces,4.83,91.0,20.0,1.0,2.0,0
+ORG100349,19.0,61.0,Littoral,Prepaid,Espèces,3.4,157.0,28.0,0.0,0.0,0
+ORG100371,80.0,33.0,Nord,Prepaid,Virement,2.29,143.0,25.0,2.0,0.0,0
+ORG100479,13.0,55.0,Centre,Prepaid,Mobile Money,0.96,17.0,20.0,0.0,0.0,0
+ORG100615,77.0,54.0,Ouest,Postpaid,Espèces,6.05,172.0,23.0,0.0,0.0,0
+ORG100261,20.0,54.0,Nord,Prepaid,Carte bancaire,4.49,106.0,21.0,0.0,1.0,0
+ORG100195,10.0,80.0,Littoral,Prepaid,Mobile Money,3.32,27.0,27.0,3.0,0.0,0
+ORG100762,114.0,63.0,Nord,Postpaid,Mobile Money,2.32,555.0,22.0,0.0,0.0,0
+ORG100672,76.0,70.0,Centre,Prepaid,Virement,2.77,697.0,38.0,2.0,1.0,0
+ORG100263,111.0,64.0,Centre,Prepaid,Mobile Money,1.92,211.0,23.0,2.0,1.0,0
+ORG100443,59.0,63.0,Littoral,Prepaid,Mobile Money,5.27,201.0,26.0,0.0,1.0,0
+ORG100617,32.0,33.0,Centre,Prepaid,Espèces,1.59,343.0,28.0,0.0,0.0,0
+ORG100304,65.0,18.0,Ouest,Prepaid,Mobile Money,1.69,265.0,25.0,2.0,0.0,0
+ORG100341,35.0,25.0,Centre,Prepaid,Carte bancaire,1.54,107.0,24.0,0.0,0.0,0
+ORG100882,54.0,49.0,Littoral,Postpaid,Mobile Money,5.6,140.0,28.0,2.0,0.0,0
+ORG100149,7.0,22.0,Centre,Hybrid,Espèces,3.57,460.0,22.0,1.0,0.0,1
+ORG100124,103.0,53.0,Centre,Prepaid,Espèces,3.03,78.0,19.0,0.0,2.0,0
+ORG100811,106.0,49.0,Littoral,Postpaid,Espèces,0.78,85.0,28.0,1.0,0.0,0
+ORG100050,91.0,81.0,Littoral,Hybrid,Espèces,2.6,78.0,20.0,0.0,1.0,0
+ORG100353,52.0,38.0,Littoral,Prepaid,Carte bancaire,3.97,211.0,25.0,1.0,0.0,0
+ORG100845,0.0,70.0,Adamaoua,Prepaid,Carte bancaire,1.78,332.0,31.0,1.0,0.0,1
+ORG100142,33.0,37.0,Centre,Hybrid,Espèces,3.32,78.0,27.0,2.0,2.0,0
+ORG100470,89.0,51.0,Littoral,Prepaid,Espèces,4.35,265.0,32.0,0.0,1.0,0
+ORG100399,37.0,43.0,Adamaoua,Prepaid,Mobile Money,2.33,366.0,26.0,0.0,0.0,0
+ORG100572,34.0,48.0,Littoral,Postpaid,Mobile Money,2.03,209.0,26.0,1.0,0.0,1
+ORG100320,38.0,79.0,Littoral,Prepaid,Mobile Money,4.22,128.0,25.0,1.0,0.0,0
+ORG100019,54.0,52.0,Adamaoua,Prepaid,Carte bancaire,9.8,197.0,23.0,0.0,1.0,0
+ORG100740,98.0,85.0,Nord,Prepaid,Espèces,0.95,69.0,32.0,0.0,0.0,0
+ORG100723,14.0,34.0,Centre,Hybrid,Carte bancaire,2.14,203.0,30.0,0.0,1.0,0
+ORG100739,108.0,55.0,Centre,Postpaid,Mobile Money,0.81,236.0,25.0,2.0,1.0,0
+ORG100407,17.0,48.0,Ouest,Postpaid,Carte bancaire,11.80875,125.0,27.0,1.0,2.0,0
+ORG100567,30.0,21.0,Sud-Ouest,Prepaid,Mobile Money,2.09,208.0,21.0,0.0,0.0,0
+ORG100038,33.0,27.0,Ouest,Prepaid,Espèces,1.81,154.0,27.0,1.0,0.0,0
+ORG100175,55.0,70.0,Adamaoua,Hybrid,Espèces,1.72,284.0,15.0,0.0,1.0,0
+ORG100245,10.0,45.0,Adamaoua,Prepaid,Mobile Money,10.04,83.0,12.0,3.0,0.0,0
+ORG100758,15.0,58.0,Littoral,Postpaid,Espèces,2.75,216.0,18.0,2.0,0.0,0
+ORG100685,96.0,52.0,Centre,Prepaid,Mobile Money,1.62,130.0,34.0,1.0,1.0,0
+ORG100870,55.0,39.0,Ouest,Postpaid,Mobile Money,11.80875,415.0,24.0,1.0,0.0,0
+ORG100154,52.0,74.0,Littoral,Prepaid,Mobile Money,2.95,331.0,18.0,0.0,1.0,0
+ORG100287,69.0,44.0,Littoral,Prepaid,Carte bancaire,0.62,289.0,25.0,2.0,0.0,0
+ORG100643,58.0,52.0,Littoral,Prepaid,Mobile Money,3.3,214.0,25.0,1.0,0.0,0
+ORG100017,15.0,32.0,Littoral,Postpaid,Carte bancaire,1.44,124.0,23.0,1.0,2.0,1
+ORG100127,92.0,34.0,Centre,Prepaid,Espèces,2.57,356.0,24.0,0.0,2.0,0
+ORG100322,74.0,67.0,Centre,Prepaid,Espèces,2.98,311.0,36.0,0.0,0.0,0
+ORG100255,17.0,77.0,Centre,Prepaid,Mobile Money,3.58,250.0,26.0,2.0,1.0,0
+ORG100602,89.0,18.0,Centre,Prepaid,Espèces,1.53,126.0,29.0,0.0,0.0,0
+ORG100880,10.0,81.0,Littoral,Hybrid,Mobile Money,0.4,43.0,22.0,0.0,1.0,0
+ORG100190,82.0,29.0,Centre,Postpaid,Mobile Money,6.61,116.0,20.0,0.0,2.0,1
+ORG100115,68.0,72.0,Littoral,Prepaid,Mobile Money,2.57,38.0,19.0,0.0,0.0,0
+ORG100695,30.0,38.0,Sud-Ouest,Postpaid,Mobile Money,4.98,323.0,30.0,1.0,2.0,1
+ORG100180,113.0,44.0,Adamaoua,Hybrid,Mobile Money,2.93,271.0,28.0,0.0,1.0,0
+ORG100301,99.0,27.0,Centre,Prepaid,Carte bancaire,5.26,155.0,29.0,2.0,0.0,0
+ORG100693,114.0,25.0,Adamaoua,Prepaid,Mobile Money,2.62,211.0,30.0,1.0,1.0,1
+ORG100651,78.0,28.0,Nord,Prepaid,Mobile Money,0.75,716.0,25.0,0.0,1.0,0
+ORG100662,4.0,75.0,Nord,Prepaid,Virement,4.42,154.0,20.0,0.0,0.0,0
+ORG100626,40.0,33.0,Littoral,Prepaid,Espèces,2.92,259.0,22.0,0.0,1.0,0
+ORG100606,39.0,51.0,Sud-Ouest,Postpaid,Mobile Money,3.32,176.0,29.0,0.0,2.0,0
+ORG100517,8.0,38.0,Adamaoua,Postpaid,Carte bancaire,3.18,85.0,26.0,1.0,2.0,0
+ORG100045,117.0,54.0,Littoral,Prepaid,Mobile Money,8.67,93.0,26.0,3.0,1.0,0
+ORG100828,104.0,67.0,Littoral,Hybrid,Mobile Money,3.76,374.0,31.0,2.0,3.0,0
+ORG100157,67.0,46.0,Ouest,Postpaid,Espèces,2.88,251.0,29.0,0.0,0.0,0
+ORG100679,113.0,55.0,Littoral,Prepaid,Mobile Money,3.06,337.0,31.0,1.0,1.0,0
+ORG100171,10.0,48.0,Littoral,Prepaid,Mobile Money,1.97,109.0,23.0,0.0,0.0,0
+ORG100016,62.0,20.0,Littoral,Prepaid,Mobile Money,1.44,689.0,30.0,2.0,0.0,0
+ORG100511,90.0,60.0,Ouest,Prepaid,Mobile Money,1.92,82.0,22.0,2.0,1.0,1
+ORG100048,82.0,62.0,Nord,Prepaid,Espèces,10.85,67.0,19.0,2.0,1.0,0
+ORG100767,58.0,21.0,Littoral,Prepaid,Mobile Money,2.02,212.0,26.0,0.0,3.0,0
+ORG100515,12.0,76.0,Centre,Prepaid,Mobile Money,2.17,329.0,23.0,1.0,0.0,1
+ORG100713,92.0,75.0,Nord,Prepaid,Mobile Money,3.03,223.0,29.0,0.0,1.0,0
+ORG100480,34.0,19.0,Ouest,Prepaid,Espèces,2.07,496.0,20.0,3.0,1.0,0
+ORG100283,59.0,85.0,Nord,Postpaid,Espèces,1.41,231.0,21.0,0.0,0.0,0
+ORG100599,77.0,46.0,Littoral,Prepaid,Mobile Money,11.80875,171.0,23.0,2.0,1.0,0
+ORG100225,37.0,60.0,Littoral,Postpaid,Espèces,8.18,266.0,25.0,1.0,0.0,0
+ORG100026,48.0,30.0,Sud-Ouest,Prepaid,Mobile Money,1.97,138.0,28.0,3.0,1.0,0
+ORG100715,96.0,38.0,Sud-Ouest,Prepaid,Mobile Money,1.42,508.0,29.0,2.0,0.0,0
+ORG100437,112.0,55.0,Littoral,Prepaid,Espèces,5.23,45.0,32.0,1.0,3.0,0
+ORG100867,101.0,60.0,Sud-Ouest,Prepaid,Mobile Money,1.51,25.0,24.0,2.0,2.0,0
+ORG100364,14.0,84.0,Adamaoua,Prepaid,Mobile Money,7.28,133.0,19.0,1.0,1.0,0
+ORG100229,21.0,31.0,Adamaoua,Prepaid,Espèces,1.98,713.0,23.0,1.0,0.0,0
+ORG100037,100.0,48.0,Ouest,Prepaid,Espèces,1.05,106.0,25.0,0.0,1.0,0
+ORG100881,102.0,52.0,Adamaoua,Prepaid,Carte bancaire,2.53,325.0,25.0,1.0,1.0,0
+ORG100469,112.0,32.0,Sud-Ouest,Prepaid,Mobile Money,4.4,367.0,24.0,1.0,0.0,0
+ORG100883,18.0,22.0,Littoral,Postpaid,Mobile Money,2.75,195.0,21.0,0.0,0.0,0
+ORG100849,73.0,76.0,Sud-Ouest,Hybrid,Mobile Money,2.67,127.0,26.0,0.0,0.0,0
+ORG100664,72.0,18.0,Littoral,Postpaid,Mobile Money,11.80875,252.0,28.0,2.0,1.0,0
+ORG100194,116.0,52.0,Centre,Postpaid,Carte bancaire,3.27,90.0,20.0,1.0,0.0,0
+ORG100778,32.0,55.0,Littoral,Prepaid,Mobile Money,1.77,39.0,29.0,0.0,1.0,0
+ORG100788,65.0,69.0,Littoral,Prepaid,Virement,1.38,551.0,30.0,2.0,1.0,0
+ORG100503,104.0,78.0,Sud-Ouest,Postpaid,Mobile Money,1.31,479.0,18.0,0.0,1.0,0
+ORG100759,88.0,26.0,Littoral,Postpaid,Mobile Money,1.56,70.0,21.0,2.0,1.0,1
+ORG100579,12.0,75.0,Ouest,Prepaid,Carte bancaire,3.32,294.0,27.0,0.0,1.0,0
+ORG100884,98.0,31.0,Sud-Ouest,Prepaid,Carte bancaire,5.88,201.0,28.0,1.0,1.0,0
+ORG100162,49.0,58.0,Nord,Postpaid,Mobile Money,2.15,93.0,30.0,1.0,1.0,0
+ORG100152,111.0,18.0,Centre,Prepaid,Virement,1.05,211.0,18.0,1.0,1.0,0
+ORG100622,19.0,50.0,Centre,Prepaid,Carte bancaire,1.82,178.0,28.0,0.0,1.0,0
+ORG100680,87.0,48.0,Centre,Postpaid,Espèces,11.80875,77.0,24.0,1.0,0.0,0
+ORG100689,94.0,28.0,Littoral,Prepaid,Mobile Money,2.5,211.0,25.0,1.0,0.0,0
+ORG100226,97.0,33.0,Centre,Prepaid,Carte bancaire,7.24,211.0,16.0,1.0,2.0,0
+ORG100628,61.0,40.0,Nord,Prepaid,Virement,0.83,157.0,28.0,2.0,1.0,0
+ORG100103,0.0,34.0,Centre,Hybrid,Virement,5.37,35.0,18.0,1.0,0.0,0
+ORG100421,84.0,35.0,Ouest,Prepaid,Espèces,3.44,345.0,23.0,3.0,0.0,0
+ORG100419,61.0,59.0,Sud-Ouest,Hybrid,Mobile Money,4.31,379.0,23.0,3.0,1.0,0
+ORG100586,83.0,65.0,Littoral,Prepaid,Mobile Money,2.2,456.0,31.0,0.0,0.0,0
+ORG100119,13.0,26.0,Ouest,Prepaid,Mobile Money,4.43,200.0,25.0,2.0,1.0,1
+ORG100053,56.0,49.0,Sud-Ouest,Postpaid,Carte bancaire,8.93,127.0,25.0,2.0,0.0,0
+ORG100151,34.0,52.0,Centre,Prepaid,Mobile Money,3.24,362.0,24.0,4.0,0.0,0
+ORG100403,117.0,24.0,Littoral,Prepaid,Carte bancaire,3.52,96.0,18.0,1.0,0.0,0
+ORG100862,14.0,43.0,Ouest,Postpaid,Mobile Money,1.06,226.0,36.0,0.0,0.0,0
+ORG100207,117.0,75.0,Littoral,Hybrid,Mobile Money,4.71,78.0,26.0,1.0,0.0,0
+ORG100770,78.0,33.0,Centre,Prepaid,Carte bancaire,2.49,211.0,24.0,2.0,0.0,0
+ORG100696,87.0,32.0,Centre,Postpaid,Carte bancaire,11.04,190.0,29.0,2.0,0.0,0
+ORG100008,24.0,84.0,Littoral,Prepaid,Mobile Money,4.29,211.0,17.0,1.0,0.0,0
+ORG100766,74.0,19.0,Littoral,Postpaid,Virement,3.32,301.0,20.0,1.0,1.0,0
+ORG100036,103.0,56.0,Sud-Ouest,Prepaid,Mobile Money,1.06,375.0,22.0,0.0,0.0,1
+ORG100452,60.0,38.0,Littoral,Prepaid,Espèces,2.25,38.0,26.0,3.0,1.0,0
+ORG100253,39.0,68.0,Littoral,Prepaid,Mobile Money,10.34,45.0,22.0,0.0,2.0,0
+ORG100303,108.0,56.0,Littoral,Postpaid,Mobile Money,9.23,113.0,27.0,0.0,1.0,0
+ORG100879,76.0,57.0,Littoral,Postpaid,Mobile Money,3.9,166.0,24.0,3.0,0.0,0
+ORG100571,50.0,84.0,Littoral,Prepaid,Carte bancaire,7.92,293.0,27.0,0.0,0.0,0
+ORG100623,50.0,76.0,Littoral,Prepaid,Mobile Money,3.57,211.0,32.0,3.0,1.0,1
+ORG100649,102.0,73.0,Littoral,Hybrid,Espèces,7.74,213.0,28.0,1.0,0.0,0
+ORG100658,8.0,56.0,Littoral,Postpaid,Mobile Money,1.72,152.0,26.0,0.0,2.0,0
+ORG100262,36.0,70.0,Nord,Prepaid,Mobile Money,1.7,312.0,20.0,1.0,0.0,0
+ORG100610,100.0,47.0,Ouest,Postpaid,Mobile Money,7.91,237.0,34.0,1.0,1.0,0
+ORG100297,53.0,64.0,Littoral,Hybrid,Virement,1.86,623.0,26.0,0.0,1.0,0
+ORG100414,2.0,20.0,Centre,Prepaid,Virement,3.32,593.0,26.0,1.0,0.0,1
+ORG100150,103.0,68.0,Ouest,Prepaid,Espèces,2.94,272.0,31.0,0.0,1.0,0
+ORG100721,112.0,28.0,Adamaoua,Prepaid,Espèces,2.37,375.0,27.0,0.0,1.0,0
+ORG100640,81.0,21.0,Littoral,Postpaid,Espèces,4.19,166.0,25.0,4.0,0.0,0
+ORG100809,120.0,28.0,Ouest,Hybrid,Espèces,6.26,61.0,23.0,4.0,2.0,0
+ORG100550,97.0,24.0,Adamaoua,Prepaid,Mobile Money,3.32,229.0,35.0,1.0,0.0,0
+ORG100812,82.0,28.0,Nord,Prepaid,Mobile Money,4.12,53.0,28.0,2.0,0.0,0
+ORG100488,92.0,46.0,Nord,Prepaid,Mobile Money,1.15,106.0,31.0,1.0,1.0,0
+ORG100147,28.0,67.0,Centre,Postpaid,Mobile Money,1.91,135.0,21.0,3.0,0.0,0
+ORG100146,4.0,29.0,Nord,Postpaid,Mobile Money,3.27,112.0,23.0,3.0,0.0,0
+ORG100659,34.0,33.0,Centre,Postpaid,Mobile Money,7.36,281.0,25.0,3.0,2.0,0
+ORG100848,99.0,76.0,Littoral,Postpaid,Mobile Money,3.2,193.0,23.0,3.0,0.0,0
+ORG100675,87.0,37.0,Adamaoua,Prepaid,Espèces,0.28,347.0,24.0,0.0,0.0,0
+ORG100348,21.0,68.0,Ouest,Prepaid,Carte bancaire,5.54,263.0,22.0,1.0,1.0,0
+ORG100463,50.0,67.0,Centre,Hybrid,Mobile Money,1.46,119.0,37.0,1.0,0.0,0
+ORG100325,27.0,60.0,Nord,Prepaid,Mobile Money,8.74,174.0,18.0,2.0,0.0,0
+ORG100186,20.0,32.0,Ouest,Prepaid,Mobile Money,2.26,200.0,27.0,1.0,1.0,0
+ORG100123,57.0,67.0,Nord,Prepaid,Espèces,3.81,422.0,26.0,0.0,1.0,0
+ORG100777,14.0,30.0,Nord,Prepaid,Mobile Money,11.80875,164.0,21.0,0.0,0.0,1
+ORG100608,117.0,40.0,Nord,Prepaid,Mobile Money,2.23,240.0,21.0,0.0,3.0,0
+ORG100143,49.0,56.0,Nord,Prepaid,Carte bancaire,1.86,84.0,22.0,2.0,0.0,0
+ORG100874,84.0,57.0,Adamaoua,Prepaid,Mobile Money,4.46,469.0,20.0,0.0,0.0,0
+ORG100197,14.0,83.0,Adamaoua,Postpaid,Virement,2.33,335.0,25.0,0.0,0.0,0
+ORG100609,103.0,45.0,Centre,Postpaid,Carte bancaire,1.01,85.0,24.0,1.0,1.0,0
+ORG100279,10.0,52.0,Littoral,Prepaid,Virement,7.76,251.0,17.0,1.0,0.0,0
+ORG100293,40.0,35.0,Littoral,Prepaid,Carte bancaire,3.24,222.0,23.0,1.0,1.0,0
+ORG100400,120.0,21.0,Adamaoua,Prepaid,Mobile Money,0.94,42.0,22.0,1.0,0.0,0
+ORG100122,79.0,52.0,Littoral,Prepaid,Mobile Money,3.32,370.0,31.0,0.0,2.0,0
+ORG100183,84.0,40.0,Littoral,Hybrid,Mobile Money,1.26,134.0,26.0,1.0,0.0,0
+ORG100438,9.0,78.0,Nord,Prepaid,Mobile Money,0.8,41.0,16.0,1.0,0.0,1
+ORG100246,91.0,63.0,Centre,Prepaid,Mobile Money,3.9,46.0,36.0,2.0,1.0,0
+ORG100415,81.0,69.0,Littoral,Prepaid,Virement,4.09,315.0,28.0,3.0,2.0,0
+ORG100808,47.0,44.0,Nord,Prepaid,Espèces,3.34,163.0,21.0,1.0,1.0,1
+ORG100129,76.0,52.0,Littoral,Prepaid,Mobile Money,3.88,48.0,22.0,4.0,2.0,1
+ORG100637,35.0,31.0,Sud-Ouest,Prepaid,Virement,11.80875,185.0,31.0,0.0,2.0,1
+ORG100402,38.0,33.0,Centre,Prepaid,Mobile Money,11.80875,270.0,24.0,0.0,0.0,0
+ORG100717,59.0,74.0,Ouest,Postpaid,Mobile Money,1.33,118.0,20.0,1.0,1.0,0
+ORG100704,15.0,20.0,Littoral,Prepaid,Mobile Money,6.65,238.0,26.0,2.0,0.0,0
+ORG100832,54.0,43.0,Ouest,Prepaid,Mobile Money,2.5,205.0,17.0,0.0,1.0,0
+ORG100219,109.0,38.0,Littoral,Prepaid,Mobile Money,5.19,140.0,23.0,1.0,3.0,1
+ORG100641,110.0,39.0,Centre,Hybrid,Mobile Money,3.32,130.0,28.0,1.0,0.0,0
+ORG100834,103.0,53.0,Sud-Ouest,Prepaid,Mobile Money,8.2,138.0,27.0,2.0,0.0,0
+ORG100868,54.0,52.0,Nord,Postpaid,Mobile Money,3.32,70.0,25.0,1.0,2.0,0
+ORG100837,23.0,62.0,Nord,Prepaid,Mobile Money,4.31,197.0,19.0,1.0,0.0,1
+ORG100624,73.0,64.0,Nord,Prepaid,Espèces,7.13,214.0,20.0,3.0,0.0,0
+ORG100765,94.0,52.0,Littoral,Prepaid,Mobile Money,1.66,32.0,23.0,2.0,0.0,0
+ORG100694,10.0,58.0,Sud-Ouest,Prepaid,Mobile Money,4.83,569.0,22.0,0.0,0.0,0
+ORG100386,8.0,25.0,Centre,Prepaid,Carte bancaire,2.74,190.0,29.0,2.0,1.0,0
+ORG100509,28.0,32.0,Sud-Ouest,Postpaid,Mobile Money,3.19,430.0,28.0,0.0,0.0,0
+ORG100749,19.0,46.0,Adamaoua,Prepaid,Espèces,11.2,211.0,18.0,0.0,1.0,0
+ORG100441,36.0,64.0,Centre,Prepaid,Mobile Money,11.28,127.0,20.0,0.0,0.0,0
+ORG100496,14.0,37.0,Littoral,Postpaid,Mobile Money,5.41,151.0,25.0,0.0,0.0,0
+ORG100112,67.0,42.0,Littoral,Prepaid,Mobile Money,11.80875,163.0,17.0,1.0,1.0,0
+ORG100691,96.0,55.0,Nord,Postpaid,Carte bancaire,3.74,79.0,24.0,2.0,1.0,0
+ORG100232,2.0,57.0,Nord,Hybrid,Virement,4.42,173.0,13.0,0.0,0.0,0
+ORG100793,99.0,80.0,Sud-Ouest,Prepaid,Mobile Money,1.98,151.0,25.0,0.0,0.0,0
+ORG100607,62.0,19.0,Ouest,Postpaid,Mobile Money,4.02,211.0,25.0,1.0,1.0,0
+ORG100671,74.0,52.0,Adamaoua,Prepaid,Carte bancaire,4.28,134.0,30.0,3.0,1.0,0
+ORG100373,45.0,54.0,Ouest,Postpaid,Mobile Money,1.94,354.0,24.0,3.0,0.0,0
+ORG100128,69.0,39.0,Littoral,Prepaid,Carte bancaire,3.33,192.0,27.0,1.0,1.0,0
+ORG100251,59.0,67.0,Centre,Prepaid,Mobile Money,4.17,220.0,32.0,0.0,0.0,0
+ORG100233,91.0,67.0,Littoral,Postpaid,Mobile Money,6.03,110.0,23.0,0.0,0.0,0
+ORG100718,28.0,39.0,Nord,Prepaid,Mobile Money,2.35,397.0,23.0,0.0,1.0,0
+ORG100676,70.0,35.0,Ouest,Prepaid,Espèces,3.83,473.0,35.0,0.0,1.0,0
+ORG100317,87.0,84.0,Sud-Ouest,Prepaid,Mobile Money,8.15,41.0,23.0,0.0,0.0,0
+ORG100648,116.0,30.0,Nord,Prepaid,Mobile Money,5.77,350.0,27.0,0.0,3.0,0
+ORG100410,21.0,52.0,Centre,Postpaid,Carte bancaire,7.98,383.0,28.0,0.0,0.0,0
+ORG100709,56.0,65.0,Sud-Ouest,Hybrid,Carte bancaire,6.01,137.0,27.0,1.0,0.0,0
+ORG100358,11.0,51.0,Littoral,Prepaid,Virement,10.72,83.0,28.0,2.0,0.0,0
+ORG100258,21.0,75.0,Sud-Ouest,Prepaid,Carte bancaire,0.83,284.0,35.0,1.0,2.0,0
+ORG100627,44.0,68.0,Ouest,Prepaid,Espèces,2.63,516.0,31.0,0.0,0.0,0
+ORG100632,52.0,21.0,Adamaoua,Postpaid,Virement,3.53,56.0,20.0,0.0,3.0,0
+ORG100282,81.0,45.0,Ouest,Prepaid,Mobile Money,1.83,253.0,25.0,0.0,0.0,0
+ORG100376,89.0,80.0,Centre,Prepaid,Carte bancaire,4.37,211.0,18.0,0.0,2.0,0
+ORG100384,3.0,21.0,Centre,Postpaid,Espèces,2.44,221.0,21.0,2.0,0.0,1
+ORG100224,87.0,21.0,Littoral,Prepaid,Espèces,2.04,267.0,32.0,3.0,2.0,0
+ORG100869,4.0,60.0,Centre,Prepaid,Mobile Money,3.83,271.0,31.0,1.0,1.0,0
+ORG100744,96.0,26.0,Centre,Prepaid,Carte bancaire,1.27,208.0,27.0,2.0,0.0,0
+ORG100472,52.0,27.0,Centre,Prepaid,Espèces,2.06,199.0,27.0,0.0,1.0,0
+ORG100347,113.0,83.0,Littoral,Prepaid,Mobile Money,3.12,353.0,23.0,1.0,1.0,0
+ORG100505,54.0,38.0,Adamaoua,Prepaid,Mobile Money,3.5,67.0,21.0,0.0,1.0,0
+ORG100639,114.0,59.0,Nord,Hybrid,Espèces,6.87,128.0,30.0,1.0,0.0,0
+ORG100366,56.0,45.0,Littoral,Prepaid,Espèces,8.12,212.0,29.0,2.0,0.0,0
+ORG100846,18.0,79.0,Littoral,Prepaid,Mobile Money,6.82,211.0,15.0,4.0,0.0,1
+ORG100824,75.0,32.0,Littoral,Prepaid,Mobile Money,11.80875,461.0,20.0,3.0,1.0,0
+ORG100619,16.0,58.0,Nord,Prepaid,Espèces,3.32,405.0,28.0,1.0,1.0,0
+ORG100779,102.0,53.0,Sud-Ouest,Prepaid,Virement,0.43,265.0,25.0,1.0,1.0,0
+ORG100645,39.0,24.0,Centre,Prepaid,Mobile Money,1.6,317.0,22.0,0.0,0.0,0
+ORG100783,14.0,54.0,Littoral,Hybrid,Virement,4.14,83.0,21.0,1.0,1.0,1
+ORG100556,89.0,52.0,Littoral,Prepaid,Mobile Money,3.37,192.0,29.0,0.0,2.0,0
+ORG100873,15.0,56.0,Sud-Ouest,Postpaid,Mobile Money,8.71,379.0,27.0,2.0,0.0,0
+ORG100577,63.0,85.0,Littoral,Postpaid,Espèces,3.32,184.0,27.0,2.0,1.0,0
+ORG100085,84.0,38.0,Littoral,Hybrid,Mobile Money,3.32,500.0,23.0,0.0,1.0,0
+ORG100242,11.0,61.0,Ouest,Prepaid,Mobile Money,3.14,47.0,22.0,0.0,2.0,0
+ORG100698,6.0,46.0,Littoral,Prepaid,Carte bancaire,2.3,155.0,30.0,0.0,1.0,0
+ORG100159,94.0,66.0,Littoral,Prepaid,Mobile Money,6.76,290.0,22.0,2.0,0.0,0
+ORG100524,38.0,52.0,Nord,Prepaid,Mobile Money,1.66,146.0,33.0,2.0,1.0,0
+ORG100035,7.0,52.0,Littoral,Postpaid,Mobile Money,6.25,193.0,19.0,0.0,1.0,1
+ORG100540,85.0,73.0,Centre,Hybrid,Espèces,3.32,318.0,20.0,1.0,1.0,0
+ORG100170,12.0,85.0,Ouest,Prepaid,Virement,7.77,352.0,29.0,1.0,2.0,0
+ORG100654,66.0,60.0,Centre,Hybrid,Mobile Money,3.38,76.0,24.0,1.0,0.0,0
+ORG100781,77.0,69.0,Sud-Ouest,Prepaid,Mobile Money,5.19,165.0,19.0,2.0,1.0,0
+ORG100773,86.0,75.0,Centre,Prepaid,Mobile Money,11.80875,247.0,18.0,1.0,2.0,0
+ORG100861,112.0,85.0,Nord,Prepaid,Mobile Money,4.97,1023.0,30.0,1.0,0.0,1
+ORG100733,93.0,26.0,Adamaoua,Postpaid,Carte bancaire,11.80875,134.0,27.0,0.0,0.0,0
+ORG100095,34.0,58.0,Adamaoua,Postpaid,Carte bancaire,1.35,143.0,26.0,0.0,3.0,1
+ORG100563,21.0,68.0,Ouest,Prepaid,Virement,5.32,275.0,26.0,2.0,0.0,0
+ORG100240,16.0,75.0,Littoral,Prepaid,Mobile Money,1.8,211.0,26.0,0.0,1.0,0
+ORG100742,76.0,57.0,Littoral,Prepaid,Carte bancaire,1.29,125.0,24.0,1.0,3.0,0
+ORG100574,0.0,53.0,Centre,Postpaid,Mobile Money,5.11,165.0,25.0,0.0,0.0,0
+ORG100690,120.0,39.0,Littoral,Postpaid,Mobile Money,6.3,37.0,24.0,1.0,3.0,0
+ORG100460,87.0,85.0,Ouest,Prepaid,Carte bancaire,1.33,161.0,17.0,0.0,0.0,0
+ORG100553,38.0,39.0,Adamaoua,Prepaid,Mobile Money,3.32,132.0,27.0,2.0,1.0,0
+ORG100799,53.0,42.0,Littoral,Hybrid,Mobile Money,8.05,326.0,30.0,0.0,0.0,0
+ORG100206,92.0,48.0,Ouest,Prepaid,Espèces,6.39,200.0,28.0,3.0,0.0,0
+ORG100392,44.0,70.0,Littoral,Prepaid,Carte bancaire,2.29,241.0,27.0,1.0,1.0,0
+ORG100397,23.0,44.0,Centre,Prepaid,Espèces,3.32,488.0,25.0,0.0,2.0,0
+ORG100774,102.0,35.0,Littoral,Prepaid,Mobile Money,6.74,211.0,29.0,2.0,2.0,1
+ORG100217,11.0,80.0,Nord,Postpaid,Mobile Money,10.75,56.0,30.0,1.0,3.0,0
+ORG100004,52.0,36.0,Ouest,Postpaid,Virement,0.92,211.0,30.0,0.0,0.0,0
+ORG100642,103.0,27.0,Littoral,Prepaid,Mobile Money,1.0,225.0,32.0,1.0,1.0,0
+ORG100817,12.0,64.0,Centre,Prepaid,Mobile Money,1.74,81.0,28.0,3.0,0.0,0
+ORG100612,94.0,71.0,Ouest,Prepaid,Espèces,6.28,237.0,23.0,2.0,0.0,0
+ORG100738,89.0,19.0,Littoral,Prepaid,Carte bancaire,1.45,400.0,25.0,0.0,2.0,0
+ORG100546,51.0,30.0,Ouest,Prepaid,Mobile Money,6.39,136.0,26.0,0.0,1.0,0
+ORG100725,14.0,70.0,Littoral,Prepaid,Mobile Money,0.35,195.0,22.0,1.0,0.0,0
+ORG100683,116.0,79.0,Centre,Postpaid,Espèces,7.66,684.0,20.0,3.0,1.0,0
+ORG100098,77.0,62.0,Centre,Prepaid,Carte bancaire,1.61,396.0,30.0,1.0,0.0,0
+ORG100727,10.0,63.0,Nord,Prepaid,Mobile Money,11.80875,202.0,31.0,1.0,2.0,1
+ORG100573,5.0,35.0,Adamaoua,Prepaid,Carte bancaire,7.31,211.0,21.0,1.0,0.0,0
+ORG100406,52.0,76.0,Ouest,Prepaid,Espèces,1.96,126.0,21.0,2.0,1.0,0
+ORG100502,116.0,40.0,Centre,Postpaid,Mobile Money,1.59,219.0,14.0,1.0,1.0,0
+ORG100047,108.0,35.0,Littoral,Prepaid,Carte bancaire,3.51,211.0,28.0,1.0,1.0,0
+ORG100032,11.0,71.0,Littoral,Prepaid,Mobile Money,5.66,211.0,32.0,2.0,0.0,1
+ORG100200,44.0,75.0,Nord,Prepaid,Mobile Money,3.49,739.0,32.0,2.0,0.0,0
+ORG100134,96.0,25.0,Centre,Postpaid,Mobile Money,1.53,497.0,20.0,3.0,1.0,0
+ORG100027,99.0,43.0,Sud-Ouest,Prepaid,Mobile Money,3.96,472.0,27.0,2.0,0.0,0
+ORG100801,36.0,47.0,Centre,Prepaid,Mobile Money,4.11,91.0,26.0,1.0,1.0,0
+ORG100230,56.0,51.0,Littoral,Postpaid,Mobile Money,5.97,165.0,22.0,2.0,1.0,0
+ORG100489,73.0,78.0,Adamaoua,Prepaid,Mobile Money,11.80875,266.0,23.0,0.0,0.0,0
+ORG100772,0.0,77.0,Sud-Ouest,Prepaid,Mobile Money,1.9,216.0,15.0,3.0,1.0,1
+ORG100378,45.0,73.0,Adamaoua,Postpaid,Espèces,2.87,167.0,26.0,2.0,0.0,0
+ORG100288,65.0,30.0,Nord,Prepaid,Mobile Money,1.77,125.0,36.0,0.0,1.0,0
+ORG100418,35.0,78.0,Littoral,Prepaid,Carte bancaire,0.5,238.0,21.0,2.0,1.0,0
+ORG100674,75.0,76.0,Sud-Ouest,Prepaid,Carte bancaire,3.65,159.0,29.0,1.0,0.0,0
+ORG100391,21.0,62.0,Littoral,Prepaid,Mobile Money,6.29,174.0,26.0,0.0,0.0,0
+ORG100592,29.0,44.0,Adamaoua,Prepaid,Mobile Money,3.99,49.0,21.0,1.0,3.0,0
+ORG100498,112.0,78.0,Adamaoua,Postpaid,Espèces,11.80875,184.0,23.0,3.0,1.0,0
+ORG100138,42.0,75.0,Ouest,Postpaid,Virement,3.88,422.0,21.0,1.0,3.0,0
+ORG100062,44.0,27.0,Sud-Ouest,Prepaid,Virement,2.4,252.0,27.0,1.0,2.0,0
+ORG100471,97.0,41.0,Ouest,Prepaid,Mobile Money,2.47,46.0,34.0,1.0,0.0,0
+ORG100647,64.0,81.0,Ouest,Prepaid,Espèces,1.37,75.0,20.0,1.0,1.0,0
+ORG100520,43.0,28.0,Littoral,Hybrid,Mobile Money,2.98,302.0,31.0,1.0,3.0,1
+ORG100064,49.0,36.0,Centre,Prepaid,Mobile Money,0.67,736.0,15.0,0.0,1.0,0
+ORG100014,86.0,59.0,Ouest,Prepaid,Espèces,11.80875,198.0,22.0,0.0,1.0,0
+ORG100156,15.0,76.0,Ouest,Prepaid,Mobile Money,2.11,50.0,24.0,1.0,0.0,0
+ORG100040,19.0,82.0,Littoral,Prepaid,Espèces,3.32,166.0,26.0,0.0,0.0,0
+ORG100492,91.0,69.0,Sud-Ouest,Prepaid,Espèces,1.91,95.0,19.0,1.0,0.0,0
+ORG100379,31.0,34.0,Ouest,Prepaid,Virement,3.32,108.0,24.0,0.0,2.0,0
+ORG100187,46.0,69.0,Centre,Prepaid,Carte bancaire,2.42,573.0,30.0,2.0,0.0,0
+ORG100763,113.0,84.0,Sud-Ouest,Prepaid,Mobile Money,3.73,165.0,28.0,0.0,1.0,0
+ORG100216,9.0,49.0,Centre,Prepaid,Mobile Money,9.22,82.0,34.0,0.0,1.0,0
+ORG100791,54.0,28.0,Nord,Postpaid,Mobile Money,2.02,259.0,30.0,2.0,0.0,0
+ORG100052,44.0,28.0,Littoral,Prepaid,Mobile Money,5.83,292.0,25.0,0.0,1.0,0
+ORG100337,38.0,83.0,Sud-Ouest,Hybrid,Mobile Money,1.95,40.0,27.0,2.0,1.0,0
+ORG100748,37.0,77.0,Ouest,Prepaid,Espèces,2.05,295.0,27.0,1.0,0.0,0
+ORG100719,72.0,26.0,Littoral,Postpaid,Mobile Money,3.59,343.0,29.0,1.0,2.0,1
+ORG100295,63.0,59.0,Nord,Hybrid,Mobile Money,3.32,696.0,24.0,0.0,1.0,0
+ORG100701,74.0,73.0,Centre,Postpaid,Mobile Money,4.02,206.0,26.0,0.0,2.0,0
+ORG100726,87.0,27.0,Nord,Prepaid,Espèces,1.49,114.0,22.0,0.0,0.0,0
+ORG100461,16.0,76.0,Centre,Postpaid,Mobile Money,3.32,320.0,23.0,1.0,0.0,0
+ORG100455,67.0,54.0,Littoral,Prepaid,Mobile Money,1.62,211.0,22.0,2.0,2.0,0
+ORG100815,101.0,36.0,Sud-Ouest,Prepaid,Mobile Money,4.65,115.0,26.0,1.0,1.0,0
+ORG100269,71.0,38.0,Ouest,Postpaid,Carte bancaire,1.14,286.0,29.0,0.0,0.0,0
+ORG100201,109.0,72.0,Nord,Hybrid,Mobile Money,1.8,33.0,30.0,3.0,0.0,0
+ORG100161,80.0,34.0,Littoral,Postpaid,Mobile Money,4.57,86.0,26.0,0.0,1.0,0
+ORG100555,61.0,71.0,Littoral,Hybrid,Mobile Money,4.66,432.0,26.0,1.0,0.0,0
+ORG100729,79.0,22.0,Sud-Ouest,Prepaid,Mobile Money,1.37,177.0,33.0,1.0,1.0,0
+ORG100401,94.0,79.0,Centre,Prepaid,Espèces,11.80875,430.0,31.0,0.0,0.0,0
+ORG100702,20.0,23.0,Ouest,Postpaid,Mobile Money,2.63,25.0,19.0,1.0,1.0,0
+ORG100476,102.0,22.0,Centre,Prepaid,Mobile Money,2.88,224.0,22.0,0.0,1.0,0
+ORG100821,80.0,84.0,Littoral,Postpaid,Mobile Money,8.07,194.0,26.0,0.0,2.0,0
+ORG100771,119.0,75.0,Littoral,Prepaid,Mobile Money,3.32,54.0,26.0,0.0,2.0,0
+ORG100105,95.0,41.0,Littoral,Postpaid,Carte bancaire,7.46,267.0,29.0,3.0,0.0,0
+ORG100565,28.0,37.0,Nord,Postpaid,Carte bancaire,2.02,176.0,21.0,0.0,1.0,0
+ORG100389,18.0,69.0,Littoral,Prepaid,Espèces,10.24,333.0,31.0,3.0,1.0,0
+ORG100001,93.0,21.0,Centre,Postpaid,Mobile Money,0.51,189.0,24.0,1.0,0.0,0
+ORG100854,34.0,31.0,Nord,Prepaid,Virement,4.06,103.0,14.0,1.0,1.0,0
+ORG100561,5.0,81.0,Sud-Ouest,Prepaid,Mobile Money,1.13,204.0,30.0,0.0,1.0,0
+ORG100080,113.0,58.0,Centre,Prepaid,Mobile Money,3.96,242.0,27.0,1.0,1.0,1
+ORG100205,32.0,52.0,Littoral,Prepaid,Virement,5.16,238.0,24.0,2.0,1.0,1
+ORG100034,107.0,61.0,Ouest,Postpaid,Mobile Money,6.76,44.0,24.0,0.0,1.0,0
+ORG100775,115.0,60.0,Littoral,Prepaid,Mobile Money,9.43,402.0,29.0,2.0,0.0,0
+ORG100508,32.0,68.0,Littoral,Postpaid,Mobile Money,1.21,107.0,31.0,0.0,0.0,0
+ORG100427,97.0,52.0,Ouest,Prepaid,Mobile Money,1.56,269.0,26.0,0.0,1.0,0
+ORG100454,72.0,45.0,Centre,Postpaid,Mobile Money,4.42,128.0,21.0,1.0,3.0,1
+ORG100091,97.0,24.0,Centre,Hybrid,Mobile Money,2.49,310.0,23.0,0.0,2.0,0
+ORG100339,115.0,85.0,Littoral,Prepaid,Mobile Money,8.41,171.0,30.0,0.0,2.0,0
+ORG100564,107.0,25.0,Littoral,Prepaid,Espèces,11.80875,208.0,32.0,1.0,1.0,0
+ORG100345,30.0,73.0,Littoral,Hybrid,Mobile Money,3.91,76.0,29.0,1.0,1.0,1
+ORG100776,51.0,59.0,Ouest,Hybrid,Virement,6.27,516.0,18.0,1.0,0.0,1
+ORG100241,70.0,76.0,Centre,Prepaid,Mobile Money,4.39,285.0,32.0,1.0,1.0,0
+ORG100013,92.0,22.0,Littoral,Prepaid,Mobile Money,3.32,270.0,33.0,0.0,2.0,0
+ORG100315,79.0,77.0,Ouest,Prepaid,Mobile Money,3.34,57.0,20.0,4.0,1.0,1
+ORG100600,74.0,76.0,Littoral,Prepaid,Mobile Money,1.61,478.0,23.0,0.0,0.0,0
+ORG100387,100.0,81.0,Centre,Prepaid,Espèces,3.32,600.0,20.0,0.0,2.0,0
+ORG100273,115.0,44.0,Centre,Hybrid,Mobile Money,2.77,211.0,17.0,1.0,0.0,0
+ORG100166,38.0,42.0,Littoral,Prepaid,Mobile Money,5.88,162.0,34.0,1.0,2.0,0
+ORG100840,34.0,71.0,Littoral,Postpaid,Mobile Money,2.63,211.0,23.0,0.0,1.0,0
+ORG100646,55.0,18.0,Littoral,Prepaid,Mobile Money,4.22,69.0,24.0,0.0,1.0,0
+ORG100818,80.0,31.0,Ouest,Prepaid,Mobile Money,5.16,41.0,27.0,2.0,0.0,0
+ORG100484,56.0,61.0,Centre,Hybrid,Mobile Money,0.57,344.0,34.0,1.0,0.0,0
+ORG100504,33.0,79.0,Littoral,Postpaid,Mobile Money,4.06,160.0,26.0,1.0,1.0,0
+ORG100831,29.0,52.0,Centre,Postpaid,Virement,3.19,460.0,15.0,1.0,2.0,0
+ORG100243,78.0,55.0,Ouest,Prepaid,Espèces,1.43,292.0,22.0,0.0,0.0,0
+ORG100566,27.0,20.0,Ouest,Postpaid,Mobile Money,2.68,602.0,23.0,0.0,0.0,0
+ORG100562,59.0,83.0,Ouest,Postpaid,Mobile Money,4.59,303.0,25.0,1.0,1.0,0
+ORG100686,49.0,42.0,Ouest,Postpaid,Mobile Money,0.47,20.0,27.0,0.0,0.0,0
+ORG100189,36.0,85.0,Sud-Ouest,Postpaid,Mobile Money,8.05,321.0,21.0,3.0,0.0,0
+ORG100782,14.0,64.0,Littoral,Postpaid,Espèces,3.75,211.0,19.0,3.0,2.0,0
+ORG100699,11.0,61.0,Ouest,Prepaid,Espèces,6.55,599.0,23.0,0.0,0.0,0
+ORG100475,94.0,23.0,Ouest,Prepaid,Mobile Money,4.75,203.0,20.0,2.0,0.0,1
+ORG100681,16.0,83.0,Littoral,Postpaid,Virement,4.26,180.0,18.0,0.0,0.0,0
+ORG100510,120.0,58.0,Littoral,Prepaid,Mobile Money,2.29,139.0,29.0,0.0,2.0,0
+ORG100058,89.0,50.0,Centre,Hybrid,Mobile Money,3.22,300.0,28.0,0.0,0.0,0
+ORG100474,76.0,42.0,Littoral,Prepaid,Mobile Money,7.21,225.0,31.0,3.0,1.0,0
+ORG100560,64.0,20.0,Ouest,Prepaid,Espèces,2.73,358.0,21.0,1.0,0.0,0
+ORG100856,29.0,68.0,Littoral,Prepaid,Mobile Money,1.24,74.0,30.0,2.0,1.0,0
+ORG100747,38.0,24.0,Ouest,Prepaid,Mobile Money,2.28,264.0,19.0,0.0,0.0,0
+ORG100252,22.0,42.0,Centre,Prepaid,Mobile Money,2.45,139.0,20.0,0.0,0.0,0
+ORG100021,44.0,45.0,Centre,Prepaid,Mobile Money,2.27,656.0,23.0,2.0,0.0,0
+ORG100313,34.0,72.0,Littoral,Prepaid,Mobile Money,10.09,32.0,15.0,0.0,0.0,0
+ORG100459,12.0,30.0,Adamaoua,Postpaid,Virement,2.83,632.0,25.0,0.0,1.0,0
+ORG100160,120.0,28.0,Centre,Postpaid,Carte bancaire,3.07,417.0,28.0,1.0,0.0,0
+ORG100276,56.0,51.0,Ouest,Prepaid,Mobile Money,1.46,705.0,26.0,1.0,0.0,0
+ORG100191,76.0,66.0,Ouest,Prepaid,Mobile Money,3.32,118.0,25.0,1.0,1.0,0
+ORG100385,14.0,43.0,Adamaoua,Postpaid,Carte bancaire,6.13,309.0,26.0,1.0,1.0,1
+ORG100413,15.0,54.0,Littoral,Prepaid,Mobile Money,3.35,248.0,25.0,0.0,1.0,0
+ORG100491,104.0,52.0,Ouest,Hybrid,Mobile Money,4.85,93.0,28.0,1.0,2.0,0
+ORG100343,62.0,85.0,Adamaoua,Postpaid,Mobile Money,8.88,313.0,29.0,2.0,1.0,0
+ORG100769,45.0,28.0,Adamaoua,Prepaid,Mobile Money,0.91,191.0,16.0,0.0,2.0,0
+ORG100308,38.0,65.0,Adamaoua,Prepaid,Mobile Money,4.28,51.0,26.0,2.0,0.0,0
+ORG100661,88.0,64.0,Littoral,Postpaid,Mobile Money,3.32,398.0,34.0,2.0,1.0,0
+ORG100130,68.0,74.0,Littoral,Prepaid,Carte bancaire,3.32,103.0,30.0,0.0,0.0,0
+ORG100663,24.0,52.0,Centre,Prepaid,Mobile Money,11.80875,211.0,32.0,2.0,0.0,0
+ORG100871,24.0,41.0,Littoral,Postpaid,Mobile Money,4.22,416.0,24.0,1.0,2.0,0
+ORG100099,16.0,57.0,Littoral,Postpaid,Mobile Money,4.17,139.0,30.0,1.0,0.0,1
+ORG100372,49.0,52.0,Nord,Postpaid,Mobile Money,6.65,212.0,23.0,1.0,2.0,0
+ORG100087,37.0,50.0,Littoral,Prepaid,Mobile Money,6.02,431.0,18.0,1.0,0.0,0
+ORG100458,101.0,57.0,Ouest,Prepaid,Mobile Money,5.03,308.0,28.0,2.0,1.0,0
+ORG100330,66.0,25.0,Ouest,Postpaid,Virement,5.12,74.0,18.0,0.0,0.0,0
+ORG100214,89.0,47.0,Littoral,Postpaid,Mobile Money,6.18,67.0,28.0,3.0,0.0,0
+ORG100466,20.0,44.0,Sud-Ouest,Prepaid,Virement,2.48,82.0,37.0,0.0,0.0,0
+ORG100121,80.0,75.0,Adamaoua,Postpaid,Mobile Money,5.75,131.0,18.0,2.0,1.0,0
+ORG100614,83.0,75.0,Ouest,Prepaid,Virement,11.80875,81.0,23.0,1.0,0.0,0
+ORG100020,60.0,66.0,Ouest,Postpaid,Mobile Money,11.80875,211.0,23.0,1.0,1.0,0
+ORG100700,62.0,39.0,Adamaoua,Prepaid,Mobile Money,11.44,103.0,27.0,2.0,0.0,0
+ORG100071,22.0,45.0,Nord,Prepaid,Carte bancaire,5.02,247.0,29.0,1.0,1.0,0
+ORG100106,94.0,55.0,Nord,Prepaid,Mobile Money,2.73,133.0,31.0,1.0,2.0,0
+ORG100270,35.0,57.0,Littoral,Prepaid,Mobile Money,1.15,196.0,17.0,1.0,1.0,0
+ORG100860,117.0,84.0,Ouest,Prepaid,Mobile Money,4.06,463.0,22.0,2.0,0.0,0
+ORG100435,14.0,25.0,Centre,Prepaid,Mobile Money,7.66,327.0,21.0,1.0,0.0,0
+ORG100102,97.0,39.0,Littoral,Hybrid,Espèces,1.91,305.0,26.0,0.0,2.0,0
